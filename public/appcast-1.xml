@@ -4,10 +4,10 @@
         <title>Chili RAW</title>
         <item>
             <title>1.7.0</title>
-            <pubDate>Sun, 15 Nov 2026 21:31:24 +0700</pubDate>
+            <pubDate>Sun, 15 Nov 2026 21:52:26 +0700</pubDate>
             <link>https://www.chiliraw.com/</link>
             <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>9</sparkle:version>
+            <sparkle:version>10</sparkle:version>
             <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -38,7 +38,7 @@
 <li><strong>Clicking one photo in a selection of several now selects just that photo.</strong></li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.7.0/Chili-RAW-1.7.0.dmg" length="53218196" type="application/octet-stream" sparkle:edSignature="k7UoCFRv45i8cFrL0PUoBJDwxaumX8alYy2oAWjqBp11s4IzYK20EeidVA2jlbq8MTf0bZhfn5CRn3y5UcbcCg=="/>
+            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.7.0/Chili-RAW-1.7.0.dmg" length="53225475" type="application/octet-stream" sparkle:edSignature="YrL8FwRBY82xNPdrnf2ayCTVAfL7SJ7B7V3cHa3icvXtRXrWUtikP67E25t4ivHRhis2wtnv52fHEseRTtcfDA=="/>
         </item>
         <item>
             <title>1.6.0</title>
@@ -77,35 +77,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.6.0/Chili-RAW-1.6.0.dmg" length="52834826" type="application/octet-stream" sparkle:edSignature="Ti8/deiUmaokbHozPsMkqe4AtMf14ygVANi+0+EPRO/xZDP0NpUpGMlv4/4CyZMeOWfdhcbmhjD7fF+gtNZCBQ=="/>
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Wed, 04 Nov 2026 01:18:54 +0700</pubDate>
-            <link>https://www.chiliraw.com/</link>
-            <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New</h3>
-<ul>
-<li><strong>Film Labor has its first film of our own: Poblano 200, a portrait colour negative with warm skin, fresh greens and soft, slightly cool highlights.</strong></li>
-<li><strong>Ancho 400, a black-and-white film of our own: luminous skin under deep, dramatic skies.</strong></li>
-<li><strong>Shishito 100, a clean modern colour negative: neutral greys, gentle highlights, film's tone without the nostalgia.</strong></li>
-<li><strong>Ghost 800T, a tungsten film of our own for city nights: cool shadows, warm lights, deep blacks.</strong></li>
-<li><strong>Habanero 100, a slide film of our own: a slide's colour, with highlights that forgive like a negative's.</strong></li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li><strong>Exporting a batch no longer slows down the other apps you are using.</strong></li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li><strong>Exporting an unedited JPEG, HEIC, PNG or TIFF no longer changes how it looks.</strong></li>
-<li><strong>JPEG XL exports keep the photo's EXIF: capture date, camera, lens and exposure.</strong></li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.5.0/Chili-RAW-1.5.0.dmg" length="52090330" type="application/octet-stream" sparkle:edSignature="+7f0k0r9F/Jn50dFYPTDde6uTfUJB9/Ab4N7Nu6gbiwjNmuzufVKr1y5fVeXYOS795wNG+yQXgGFeJdqxVVWDg=="/>
         </item>
     </channel>
 </rss>
