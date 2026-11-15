@@ -106,6 +106,9 @@ These rating and flag keys work on the focused photo (or the whole selection) in
 | B | Before / after loupe | |
 | = / − | Zoom the before/after loupe | ● |
 | ⌥P | Proof (render through an export recipe) | ● |
+| ⌘F | Find a control | |
+| D | Speed Edit on / off | ● |
+| , / . | Speed Edit: previous / next slider | ● |
 
 *Press a tab key once to open that tab, again to return to Edit. Scroll to zoom; drag to pan when zoomed.*
 

@@ -15,7 +15,7 @@ Drag the slider at the top-left of the toolbar (the small grid icon on the left 
 
 The tile with the amber outline is the *focused* image; the highlighted tiles are the *selection*. Ratings, flags, Rename and Delete all act on the selection — or, if nothing is selected, on the focused tile.
 
-- **Click** a tile to select just that one (and focus it).
+- **Click** a tile to select just that one (and focus it) — also when it is part of a larger selection.
 - **⌘-click** to add or remove a tile from the selection.
 - **⇧-click** to select a range from the focused tile through the one you click.
 - **⌘A** selects every tile currently shown (respecting any active filter or search). The grid must have keyboard focus — click an empty part of it first if ⌘A doesn't respond.
@@ -40,9 +40,11 @@ Flags are separate from stars, so an image can be both rated and flagged.
 
 A typical pass: arrow through the folder, tap **X** on the throwaways and **P** (or a star) on the keepers, then use the sidebar filter to isolate the rejects and delete them.
 
+With a filter on, a star, flag or colour label can take a photo out of the grid — rate a photo 2 stars while showing 3 stars and up, and it goes. When that happens, a message at the bottom of the window says so, with an **Undo** button that puts the old rating, flag or label back and the photo with it.
+
 ## Deleting to Trash (and undo)
 
-Press **Delete** (⌫ or ⌦) or click the trash button in the toolbar to move the active images to the macOS Trash. The toolbar button shows a count so you can see exactly how many will go. Nothing is erased — everything lands in the Finder Trash, and **⌘Z** (Edit → Undo) restores the most recent batch to its original place in the grid.
+Press **Delete** (⌫ or ⌦) or click the trash button in the toolbar to move the active images to the macOS Trash. The toolbar button shows a count so you can see exactly how many will go. Nothing is erased — everything lands in the Finder Trash, and **⌘Z** (Edit → Undo), or the **Undo** button on the message that appears, restores the most recent batch to its original place in the grid.
 
 A photo goes with everything that belongs to it: the other half of a RAW+JPEG pair shown as one tile, its sidecar files (XMP from Lightroom or darktable, RawTherapee's and DxO's settings, Apple's .AAE edits, a camera's .THM thumbnail), and its edits in Chili RAW — develop settings, versions, Pixels layers and Film Labor looks. So a later photo that happens to get the same file name starts clean instead of inheriting them. A sidecar that a RAW and a JPEG share stays for as long as either of them is still there. **⌘Z** brings all of it back together. If you put a file back from the Finder Trash yourself instead, the files return but the Chili RAW edits do not.
 
@@ -68,7 +70,7 @@ The toolbar above the grid is split by what each button *does*, and that split i
 
 - **Select** — select all / none / invert, plus **Select only** by rating, flag or media type.
 - **Sort** — the orders above, and the scoring controls.
-- **Filter** — rating (*at least* or *exactly*), colour flags with live counts, media type, place, people (**All of them** / **Any of them**), *More than one edit version*, and *Screenshots & documents*. A line at the bottom counts what's showing, **Save as Smart Folder** turns the current rules into a saved one, and **Clear all filters** drops them. Closing the band **leaves the rules on** — the count in the toolbar tells you they're there, and **⌥F** reopens it.
+- **Filter** — rating (*at least* or *exactly*), colour flags with live counts, media type, place, people (**All of them** / **Any of them**), *More than one edit version*, and *Screenshots & documents*. A line at the bottom counts what's showing, **Save as Smart Folder** turns the current rules into a saved one, and **Clear all filters** drops them. Closing the band **leaves the rules on** — the count in the toolbar tells you they're there, and **⌥F** reopens it. When you select photos, the band folds to one line that lists the rules that are on, to make room for the selection's actions; click **Filter** to open it in full again.
 - **View** — tile size, and what each tile carries: filename, file-type badge, rating & flag, sequence number, Vision score chip, and a tint on the photos that live directly in the selected folder rather than in a subfolder. Under **Panels** it also holds the metadata panel, **Focus peaking** and **Show focus point** ([chapter 3](/manual/loupe-and-viewer/)).
 - **Notes** opens the folder's notes in a panel beside the grid ([chapter 1](/manual/getting-started/), *Folder notes*).
 - **Stacks**, **Search** and **Loupe** open their own bands beside them (**⌥S** shows and hides the stack settings).

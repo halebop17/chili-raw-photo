@@ -93,6 +93,7 @@ Everything about copies of your work — the Vault, and the per-folder safety ne
 Every AI feature runs **on-device — no image ever leaves your Mac.** The app ships with **no** AI models: each one is downloaded here on demand and can be deleted at any time. The built-in Subject and Person masks use macOS directly and need no download.
 
 - **Activate AI features** — the master switch. With it off, no model runs and the AI controls stay out of the way.
+- **AI-Free Mode** — for competitions that don't allow AI. It hides every tool that changes a photo with AI: the AI masks (Subject, Person, Background, Sky, Object, Depth and face parts), Generative Remove, Bokeh, Fog, Motion Blur's Depth, AI Denoise, AI Detail, Deblur and AI upscaling. People and photo search stay, since they find photos without changing them, and so do the classic masks, Auto and Match Colours. Classic noise reduction takes AI Denoise's place. Edits already made with an AI tool still show.
 - **The model list**, grouped by what each does: **Download** fetches one (under 1 MB to 4 GB; the 4 GB *Generative Remove (Best) and Extend* model needs a Mac with 16 GB of memory, and says so on one that has less), **Cancel** stops a download, **Delete** removes it. A model whose download has moved on shows *“A newer version is available”* with an **Update** button — **nothing ever downloads by itself**, the model you have keeps working in the meantime, and a cancelled or failed update leaves it exactly where it was. No restart needed.
 - **Storage** — how much the installed models take, **Model Licenses…** (every model's licence and author), and **Remove All AI Models**.
 - Some entries are macOS-version-gated (*Upscale 4× (Apple)* needs macOS 26) and say so rather than disappearing.
@@ -122,6 +123,10 @@ Chili RAW keeps a disk cache of thumbnails and previews so folders reopen instan
 - **Current disk usage** and free space on the drive — click **Refresh** to measure, or **Clear cache** to wipe it (thumbnails regenerate as you browse).
 - **Face thumbnails** — the small crops behind the People view. They're kept *out* of the size limit and never evicted (cheap to store, expensive to rebuild); **Clear face thumbnails** re-crops every photo with a face on your next visit to People.
 - **Cache location** — click **Move…** to relocate the cache to another drive (for example an external SSD) to save room on your boot disk; existing thumbnails are moved, not regenerated. **Reset to Default** returns it to the standard location.
+
+**Storage**
+
+How much space Chili RAW's caches and AI models take. **iPhone sending, left over** is what an interrupted send to the iPhone left behind; **Clear** removes it.
 
 ## Updates
 

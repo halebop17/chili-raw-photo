@@ -64,32 +64,32 @@
   "hash": "1374a5e4026ed243"
  },
  "/changelog/": {
-  "date": "2026-11-14",
-  "hash": "a5ffa158ca2b9562"
+  "date": "2026-11-15",
+  "hash": "d9cc12348fbd374a"
  },
  "/changelog/2026-q1/": {
-  "date": "2026-11-14",
-  "hash": "c8d4dce69ac10478"
+  "date": "2026-11-15",
+  "hash": "f419f7cae4a5a310"
  },
  "/changelog/2026-q2/": {
-  "date": "2026-11-14",
-  "hash": "638b2ddaf9783a8b"
+  "date": "2026-11-15",
+  "hash": "f7b129a4bf6c48a5"
  },
  "/changelog/2026-q3/": {
-  "date": "2026-11-14",
-  "hash": "44321b7de3dd3e3a"
+  "date": "2026-11-15",
+  "hash": "84b1636ab2011937"
  },
  "/changelog/2026-q4/": {
-  "date": "2026-11-14",
-  "hash": "fc9d9f645fd757af"
+  "date": "2026-11-15",
+  "hash": "c1a70fa0d76cb7f7"
  },
  "/contact/": {
   "date": "2026-11-12",
   "hash": "94c5dd9c20b94dda"
  },
  "/download/": {
-  "date": "2026-11-14",
-  "hash": "72f642a04d81c624"
+  "date": "2026-11-15",
+  "hash": "858638a302e9374d"
  },
  "/features/": {
   "date": "2026-11-14",
@@ -212,20 +212,20 @@
   "hash": "21c839bec39b3ba5"
  },
  "/manual/browsing-and-culling/": {
-  "date": "2026-10-08",
-  "hash": "9f39e2868c5dc9f0"
+  "date": "2026-11-15",
+  "hash": "195dc342fe3462ba"
  },
  "/manual/catalog-and-search/": {
   "date": "2026-10-08",
   "hash": "f0d9dba13bc197f2"
  },
  "/manual/collections-and-backups/": {
-  "date": "2026-10-08",
-  "hash": "67e5f29f3c201bd5"
+  "date": "2026-11-15",
+  "hash": "f1bac074ec5bb4b7"
  },
  "/manual/develop/": {
-  "date": "2026-10-08",
-  "hash": "9208cb82b2c6221e"
+  "date": "2026-11-15",
+  "hash": "70e935c90f2075af"
  },
  "/manual/exif-and-iptc/": {
   "date": "2026-10-08",
@@ -244,8 +244,8 @@
   "hash": "40ddebd48834a5d8"
  },
  "/manual/keyboard-shortcuts/": {
-  "date": "2026-10-08",
-  "hash": "2dd9bd095c79a396"
+  "date": "2026-11-15",
+  "hash": "61682924815c7bc4"
  },
  "/manual/lift-and-stamp/": {
   "date": "2026-10-08",
@@ -264,8 +264,8 @@
   "hash": "39ae724cabea6f49"
  },
  "/manual/settings/": {
-  "date": "2026-10-22",
-  "hash": "134b7692ef0e1f6c"
+  "date": "2026-11-15",
+  "hash": "f9035d919fbe81cf"
  },
  "/manual/stacks/": {
   "date": "2026-10-08",

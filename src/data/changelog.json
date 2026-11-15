@@ -22,6 +22,47 @@
     "sections": [
       {
         "title": "November 2026",
+        "version": "1.7.0",
+        "year": 2026,
+        "quarter": 4,
+        "groups": [
+          {
+            "name": "New",
+            "items": [
+              "<strong>AI-Free Mode.</strong> One switch in Settings ▸ AI hides every tool that changes a photo with AI, for competitions that don't allow it.",
+              "<strong>A second window for a second display.</strong> Window ▸ Second Display shows the photo you're working on, and follows your edits live in Develop.",
+              "<strong>The vignette's centre can be moved.</strong> Click Move Centre in the Vignette card and drag on the photo; double-click puts it back.",
+              "<strong>Find a control.</strong> Press ⌘F in Develop and type a few letters: the panel shows only the cards that match, with the slider marked.",
+              "<strong>Speed Edit.</strong> Press D in Develop and drag anywhere on the photo to move a slider; , and . switch to the next one.",
+              "<strong>Drag on the photo to change the Color Mixer.</strong> Click the target in the Color Mixer, then drag up or down on a colour.",
+              "<strong>Black &amp; white gets a B&amp;W Mix, lens filters and toners.</strong> Set how bright each colour turns out in grey, or click a filter; tint the print with Sepia, Selenium, Gold, Platinum or Cyanotype.",
+              "<strong>Motion Blur.</strong> Linear, Zoom or Spin, with the centre placed on the photo, and nearer things blurring more where the photo has a depth map.",
+              "<strong>Fog</strong> that thickens with distance and can lie low on the ground, in any colour from cool to warm."
+            ]
+          },
+          {
+            "name": "Changed",
+            "items": [
+              "<strong>Rating, picking or labelling a photo out of a filtered grid now offers Undo</strong>, and so does moving photos to the Trash.",
+              "<strong>Exports and other jobs can retry the files that failed</strong>, and the message when one finishes has Show in Finder or Retry.",
+              "<strong>An export interrupted by quitting carries on the next time Chili RAW opens.</strong>",
+              "<strong>Settings ▸ Performance shows how much space Chili RAW's caches and AI models take</strong>, and can clear files left over from an interrupted send to the iPhone.",
+              "<strong>The Filter button opens the full filters even while photos are selected.</strong>",
+              "<strong>Before, Curtain and Loupe moved to the column of buttons on the right of the photo</strong>, with the other viewer controls."
+            ]
+          },
+          {
+            "name": "Fixed",
+            "items": [
+              "<strong>The sliders in Settings no longer show a dashed line underneath them.</strong>",
+              "<strong>Clicking one photo in a selection of several now selects just that photo.</strong>"
+            ]
+          }
+        ],
+        "latest": true
+      },
+      {
+        "title": "November 2026",
         "version": "1.6.0",
         "year": 2026,
         "quarter": 4,
@@ -59,7 +100,7 @@
             ]
           }
         ],
-        "latest": true
+        "latest": false
       },
       {
         "title": "November 2026",
@@ -248,7 +289,7 @@
         "latest": false
       }
     ],
-    "count": 117
+    "count": 134
   },
   {
     "slug": "2026-q3",

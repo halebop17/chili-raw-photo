@@ -11,7 +11,10 @@ Develop is Chili RAW's non-destructive editor. You work on **one photo at a time
 
 - Switch to Develop with **⌘2**, the left sidebar, or **View ▸ Develop**. Double-clicking a photo anywhere also lands here.
 - The right-hand tool panel is **collapsed by default**, so Develop opens as a fast full-screen viewer. Click the **sliders** button at the top-right to show or hide the edit tools. With the tools hidden and no edits applied, the photo renders straight from the fast preview cache.
-- The three floating buttons at the top-right are: **Copy Settings** (tag icon), **Info** (i — also the **I** key), and **Show/Hide edit tools** (sliders icon).
+- The column of buttons at the top-right of the photo holds every viewer control, in three groups:
+  - **Show/Hide edit tools** (sliders icon) and **Info** (i — also the **I** key).
+  - How you look at the photo: **Before**, **Curtain** and **Loupe** (see *Before / After, and Proof*), **Proof** (eye), and **HDR** on a display that can show it.
+  - Reusing a look: **Copy Settings** (tag icon) and **Presets**.
 - **Drag the panel's left edge** to make it wider or narrower (310–390 px; it starts at 322 and remembers your choice). Only the slider tracks change length — every label, value, button and swatch keeps its size and place, so a wider panel just buys you finer slider control on a big screen.
 
 ## The preview: zoom, pan, and navigation
@@ -34,6 +37,24 @@ The zoom readout at the bottom-right is also a menu: **Fit, 100%, 200%, 400%, 80
 Every slider row behaves the same way. Drag the slider, type a number in the field, or use the small **up/down stepper** to nudge by a natural step. **Double-click the label or the slider** to reset that one control to its default. Temp, Tint, Vibrance and Saturation have colored tracks so you can see the direction of the change.
 
 Readouts follow your Mac's region: where it writes decimals with a comma, a slider shows **1,5 EV** rather than 1.5 EV.
+
+## Find a control
+
+Under the tabs, **Find a control** finds any slider without remembering which card it is in. Press **⌘F** in Develop, or click the row, and type.
+
+- With each letter, the cards that don't match fade away and the ones that do open, with the match marked: a few letters of a card's name (*deh* for Dehaze), a slider's name (*cla* for Clarity, in Presence), or what you want to do (*noise*, *sharpen*, *haze*, *white balance*, *grain*).
+- It searches the Edit and Grading tabs together, including cards that are switched off or hidden. A card that is off shows dimmed; switch it on to use it.
+- Controls in **Geometry**, **Repair** and **Masking** are listed under **In other tabs**. Click one to go there.
+- **Return** opens the first match in its own tab, switched on. **Esc** clears the search and puts the panel back.
+
+## Speed Edit
+
+Speed Edit puts a slider under your pointer, so you can adjust without leaving the photo.
+
+- Press **D** in the Edit tab. A label at the foot of the photo names the slider and shows its value.
+- **Drag left or right anywhere on the photo** to move it. Hold **⇧** for fine steps, **⌥** for coarse ones. Double-click puts the slider back to 0.
+- **,** and **.** step to the previous or next slider: Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Texture, Clarity, Dehaze, Vibrance and Saturation.
+- **Esc**, or leaving the Edit tab, turns it off. Each drag is one undo step.
 
 ## Taking an edit back
 
@@ -137,6 +158,10 @@ Under the channel buttons, **RGB curve** sets how the RGB curve meets the colour
 
 *As a curve.* The switch at the top of the section, **Sliders | Curve**, shows the same mixer as three curves — Hue, Saturation and Luminance, on the same tabs — with every hue from red to red across and flat through the middle meaning no change. The eight colored dots on the curve are the eight sliders: drag one up or down and its slider moves with it. Click anywhere on the curve to add a point of your own at that hue, for a color that falls between two bands — a sky between Aqua and Blue, skin between Red and Orange — and drag it wherever you like. A point only reaches as far as the points either side of it, so it changes that color and nothing else. Double-click a point you added, or drag it off the top or bottom, to remove it. The strip under the curve shows every hue, and the thinner strip below it what each becomes. While you're on the sliders, a dot on **Curve** means points have been added there. The section remembers which view you used last.
 
+*Dragging on the photo.* Click the **target** button in the Color Mixer, then press on a colour in the photo and drag up or down: the band (or the two bands) that colour belongs to moves, in whichever tab is showing — Hue, Saturation or Luminance. On the Luminance tab, press on the sky and drag down to darken just the sky. A press on something grey does nothing. **Esc** ends it.
+
+*B&W Mix.* With **Black & White** on in Basic, the Color Mixer becomes **B&W Mix**: eight sliders, **Red** to **Magenta**, that set how light or dark each colour turns out in grey. The **Filter** buttons along the top — **Yellow**, **Orange**, **Red**, **Green**, **Blue** — set them the way a coloured filter on the lens would: a red filter darkens a blue sky and lightens skin; green lightens foliage. **None** puts them back.
+
 **Tone Mapping.** Sets the display tone transform. **Mode** is one of three:
 
 - **AgX** (the default) — a hue-preserving filmic roll-off. In AgX you also get Toe (shadow roll-off), Shoulder (highlight roll-off) and Preserve Hue (0…100%, default 60). Contrast and Saturation are the ordinary Basic sliders; they feed AgX rather than having separate copies here.
@@ -192,13 +217,14 @@ The two AI rows carry a violet dot: they run a model you downloaded yourself, on
 
 A gradient that is smooth in the photo is shown smooth on the Develop canvas too, at fit and at 1:1, without faint steps.
 
-**Vignette.** Darkens or lightens the corners on purpose, as a finishing touch. It follows your crop: the vignette is centred on the picture as you cropped and straightened it, not on the original frame. (Removing the darkening your *lens* put in the corners is a different job — that is **Lens Corrections** on the Geometry tab.)
+**Vignette.** Darkens or lightens the corners on purpose, as a finishing touch. It follows your crop: the vignette is centred on the picture as you cropped and straightened it, not on the original frame — unless you move its centre. (Removing the darkening your *lens* put in the corners is a different job — that is **Lens Corrections** on the Geometry tab.)
 
 - **Amount** (−100…+100) — negative darkens the corners, positive fades them towards white. 0 is off.
 - **Midpoint** (0…100, default 50) — how far in the vignette reaches. Lower brings it in towards the centre; higher keeps it in the corners.
 - **Roundness** (−100…+100) — 0 is an oval that fits the frame, +100 a circle, −100 a rounded rectangle.
 - **Feather** (0…100, default 50) — how soft the transition is. 0 gives a hard edge.
 - **Highlights** (0…100) — with a negative Amount, keeps bright things in the corners bright: a lamp or a window stays lit while the shadows around it darken.
+- **Move Centre** — click it, then drag the pin on the photo to centre the vignette on your subject rather than the frame. A faint outline shows its reach. **Double-click** the pin to put it back in the middle.
 
 The four sliders under Amount wait until Amount moves. The vignette isn't offered for video clips.
 
@@ -209,6 +235,23 @@ The four sliders under Amount wait until Amount moves. The vignette isn't offere
 - **Focus Near / Focus Far** set the band that stays sharp; **Transition** sets how fast the blur grows outside it (small = a narrow plane of focus, large = a gradual falloff).
 - **Pick Focus** then clicking your subject places that band for you — usually faster than the two sliders.
 - **Aperture** picks the shape of the iris: round, or 5, 6 or 7 blades. A defocused point light is smeared into an image of the opening, so a 6-blade iris puts hexagons in the background. The chips draw the shape rather than naming a number.
+
+**Motion Blur** *(Pro)*. Adds movement to a still photo.
+
+- **Linear**, **Zoom** or **Spin**: blur along a line, out from a point (a zoom burst), or around a point.
+- **Amount** (0…100) — how far things smear. 0 is off.
+- **Angle** (−180…180°, Linear) — the direction of the movement.
+- **Centre** (Zoom and Spin) — click **Move Centre**, then drag the pin on the photo to where the zoom or spin starts. **Reset** puts it back in the middle.
+- **Depth** (0…100) — how much more near things blur than far ones, as they would from a moving car. It uses the photo's distance map: run **Analyze Depth** in the Bokeh or Fog card first.
+
+**Fog** *(Pro)*. Fog that thickens with distance, read off the photo's own distance map, so it wraps around what is near and swallows what is far.
+
+- **Analyze Depth**, in the card's title bar, runs the depth model once for this photo (Bokeh shares the result). The sliders work once it is done.
+- **Density** (0…100) — how thick the fog is. The low end gives a light haze; past the middle, far things disappear.
+- **Start** (0…100) — how far away the fog begins. 0 starts it at the camera.
+- **Ground** (0…100) — keeps the fog low, thinning towards the top of the frame, for mist lying on a valley floor.
+- **Warmth** (−100…+100) — from a cool blue fog to a warm golden one.
+- **Brightness** (0…100, default 70) — how light the fog is.
 
 **Blend** *(collapsed by default)*. Puts a second photo over this one as a layer. Drag a photo from the filmstrip onto the image, or add it from the panel, then set **Mode** (the usual blend modes), **Opacity**, **Scale** (50…200 %) and **X / Y Offset**. **Use layer's own edits** renders the other photo through *its* develop settings rather than raw. The blend happens after developing, so both photos arrive in the same rendering.
 
@@ -229,6 +272,7 @@ Below the three wheels:
 
 - **Blending** (0…100, default 50) — how softly the Shadows / Midtones / Highlights ranges hand off to each other. Higher blends them more gradually; lower makes the split more distinct.
 - **Balance** (−100…+100) — shifts where the split between ranges falls. Positive pushes it toward the highlights (the Highlights wheel reaches further down into the midtones); negative toward the shadows.
+- **Toner** — with **Black & White** on, a row of toners tints the print the way a toner bath does: **Sepia** (warm brown), **Selenium** (a slight cool purple-black in the shadows), **Gold** (blue-black shadows), **Platinum** (a soft warm neutral) and **Cyanotype** (blue throughout). A toner only sets the wheels, so you can adjust it from there. **None** gives a neutral print.
 
 - **LUTs.** Click **Choose LUT** to pick from a folder of your own `.cube` LUTs (with subfolders as submenus), or **Choose LUT Folder…** to link one. **Import .cube…** copies LUT files into Chili RAW's own library, where they appear under **Imported**. You can also link a LUT folder up front in **Settings ▸ Film LUTs ▸ LUT folder** (scanned recursively).
 - **Strength** (0…100%, default 100) blends the LUT over the graded image — dial it down to mix the look with your straight develop. 0 is off.
@@ -388,7 +432,7 @@ A **Film Labor Look belongs to the version that owns it**, like every other edit
 
 ## Before / After, and Proof
 
-- Three ways to see the untouched photo, all off in crop mode:
+- Three ways to see the untouched photo, all off in crop mode. Each has a key and a button in the column at the top-right of the photo:
   - **\\** flips the whole frame to the original (Lightroom muscle memory).
   - **⇧\\** (**|**) draws a **curtain** — before on one side of a wipe, after on the other.
   - **B** brings up a **before/after loupe** — a circle over the canvas showing the original underneath. **=** and **−** (or the wheel, or the on-screen ± buttons) resize it.
@@ -407,6 +451,10 @@ Many photos carry **HDR**: most recent iPhone photos, and HEIC or JPEG files sav
 - Before / After, Proof, Masking and Heal show the standard picture.
 - The histogram and the clipping warnings count highlights shown brighter than white as clipped.
 - When you turn HDR on, and after you change the display's brightness, the photo takes a moment to catch up.
+
+## A second window for a second display
+
+**Window ▸ Second Display** opens the photo in a window of its own — put it on a second screen and keep the panel on the first. In Develop it follows your edits as you make them; in the grid it shows the photo you have selected. It has its own zoom and pan, fit to the window to start with, and it remembers its size and place.
 
 ## Editing several photos at once (Auto Sync)
 
@@ -491,6 +539,8 @@ Click **Export…** (in the footer, on any tab — in the Pixels inspector's foo
 | **Metadata** | **All metadata** or **None**, with **Write GPS coordinates** and **Remove person info & faces** as separate switches — the two things you might not want to publish. A photo with a generative removal or filled edges carries the “edited with generative AI” label either way. |
 | **If the file exists** | Add a number so nothing is overwritten (default), overwrite, or skip. |
 | **Output** | Default is an **Exports/** subfolder inside each photo's folder; **Choose…** to override, **Default** to revert |
+
+An export runs in the background in the **Jobs** panel (the toolbar button with the count). When it finishes, a message at the bottom of the window says so, with **Show in Finder**. If some files failed, the message offers **Retry**, and **Retry failed** in the Jobs panel exports just those again. An export interrupted by quitting Chili RAW carries on the next time it opens.
 
 ## Export favourites — ⌘E and ⇧⌘E
 
