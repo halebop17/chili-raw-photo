@@ -9,11 +9,18 @@
         "version": "next release",
         "year": null,
         "quarter": null,
-        "groups": [],
+        "groups": [
+          {
+            "name": "Fixed",
+            "items": [
+              "<strong>Show on iPhone works from two Macs on the same Apple Account.</strong> The iPhone shows each Mac's sets and saved Looks side by side, and a photo sent with Send to Mac arrives on one Mac only."
+            ]
+          }
+        ],
         "latest": false
       }
     ],
-    "count": 0
+    "count": 1
   },
   {
     "slug": "2026-q4",
