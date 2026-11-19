@@ -1,0 +1,100 @@
+---
+import Article from "../../layouts/Article.astro";
+import BeforeAfter from "../../components/BeforeAfter.astro";
+import FilmGrid from "../../components/FilmGrid.astro";
+---
+<Article slug="spektrafilm-mac"
+         description="What spektrafilm is, why spectral film simulation looks different from a LUT, and the ways to use it on a Mac, from Python to darktable to a native app.">
+  <p>If you follow film emulation at all, you have probably seen spektrafilm by now. It turns up in forum threads, in darktable's module list and in a growing number of small apps built on top of it. It is one of the most interesting things to happen to film looks in years, and it is worth understanding what it actually does before you decide how to use it.</p>
+  <p>Here is what spektrafilm is, why its results look different from a preset, and the ways you can run it on a Mac today, including a different route if what you want is that kind of film rendering inside an ordinary RAW editor.</p>
+
+  <h2>What spektrafilm is</h2>
+  <p><a href="https://github.com/andreavolpato/spektrafilm" rel="noopener">Spektrafilm</a> is an open project by Andrea Volpato that simulates analog photography from the manufacturers' own measurements. Instead of copying what a scanned roll looks like, it starts from the spectral data in film and paper datasheets and works through the process the way a lab would:</p>
+  <ul>
+    <li><strong>The negative.</strong> Three emulsion layers, each with its own sensitivity and curve, plus the couplers that give a negative its orange mask and push saturation up.</li>
+    <li><strong>The print.</strong> The negative is projected onto a virtual colour paper through an enlarger with colour filters.</li>
+    <li><strong>The scan.</strong> The print is measured the way a scanner would see it.</li>
+    <li><strong>The physical effects.</strong> Grain, halation, scattering and pre-flashing of the paper.</li>
+  </ul>
+  <p>The author is open about its status: it is described as highly experimental, developed in spare time, changing quickly, with many controls not yet documented. That is part of its appeal. It is a reference people learn from and build on.</p>
+
+  <figure>
+    <svg viewBox="0 0 720 150" role="img" aria-label="The film chain: scene, negative, print or scan, finished picture" class="chain-svg">
+      <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="middle">
+        <rect x="6" y="40" width="140" height="70" rx="10" class="c-box"/><text x="76" y="70" class="c-t">SCENE</text><text x="76" y="90" class="c-s">your RAW file</text>
+        <rect x="196" y="40" width="140" height="70" rx="10" class="c-box"/><text x="266" y="70" class="c-t">NEGATIVE</text><text x="266" y="90" class="c-s">3 layers, couplers</text>
+        <rect x="386" y="40" width="140" height="70" rx="10" class="c-box"/><text x="456" y="70" class="c-t">PRINT / SCAN</text><text x="456" y="90" class="c-s">paper or scanner</text>
+        <rect x="576" y="40" width="138" height="70" rx="10" class="c-box c-end"/><text x="645" y="70" class="c-t">PICTURE</text><text x="645" y="90" class="c-s">what you export</text>
+        <text x="266" y="134" class="c-s">halation and grain happen here</text>
+        <path d="M146 75h44M336 75h44M526 75h44" class="c-arrow"/>
+      </g>
+    </svg>
+    <figcaption class="art-cap">Every spectral film simulation follows this chain. A LUT jumps straight from the first box to the last.</figcaption>
+  </figure>
+
+  <h2>Why it looks different from a preset</h2>
+  <p>A preset or a LUT is a fixed answer: this colour becomes that colour. It was made from someone else's photos, so it lands differently on yours, and it has no idea what exposure is. A simulation like spektrafilm has no fixed answer. It works out what film would have done with the light in your file, so a brighter exposure gives a denser negative and a print that behaves like a denser negative, not a preset pushed brighter.</p>
+  <p>The differences you notice are the ones film photographers describe: highlights that fade into the paper instead of clipping, colour that shifts with brightness, and grain and glow that only appear where the light was. We go into this in more detail in <a href="/articles/film-emulation-vs-luts/">why a LUT is not a film look</a> and <a href="/articles/film-presets-look-wrong/">why film presets look wrong on half your photos</a>.</p>
+
+  <h2>The ways to use spektrafilm on a Mac</h2>
+  <p>There is no single spektrafilm app. There is the reference project and a handful of tools that use it in different ways.</p>
+  <div class="opt-table" role="table" aria-label="Ways to use spektrafilm on a Mac">
+    <div class="ot-row ot-head" role="row"><span role="columnheader">Route</span><span role="columnheader">What it is</span><span role="columnheader">Good for</span></div>
+    <div class="ot-row" role="row"><span role="cell"><strong>spektrafilm itself</strong></span><span role="cell">The Python project, with its own desktop window for opening RAW files and trying stocks</span><span role="cell">The full set of controls, straight from the source. Needs a Python setup, and full-size export is slow by the author's own account</span></div>
+    <div class="ot-row" role="row"><span role="cell"><strong>darktable</strong></span><span role="cell">A spektrafilm module in darktable, using spektrafilm's measurement data</span><span role="cell">darktable users. It takes the place of filmic, sigmoid or AgX, and downloads a data pack first</span></div>
+    <div class="ot-row" role="row"><span role="cell"><strong>ART</strong></span><span role="cell">LUTs generated by spektrafilm's LUT tool, loaded into ART</span><span role="cell">Fast colour, without the spatial effects a LUT cannot hold</span></div>
+    <div class="ot-row" role="row"><span role="cell"><strong>FLX Film Lab</strong></span><span role="cell">A Mac and Windows app whose film model is a native port of spektrafilm</span><span role="cell">Trying spektrafilm without installing Python</span></div>
+  </div>
+  <p>Which one suits you depends mostly on where the rest of your editing happens. If you already live in darktable, the module is the obvious place to start. If you want to understand the model, run the original.</p>
+
+  <h2>Film Labor: the same kind of chain, inside a RAW editor</h2>
+  <p>Chili RAW's <a href="/features/film-labor/">Film Labor</a> is not spektrafilm and is not built on it. It is our own model of the same physical chain: exposure onto a negative, development, halation, grain, then a print on one of eight papers or a lab-style scan, and finally the light the print is viewed in. The difference is where it lives. Film Labor sits inside a RAW developer that also culls, catalogues, masks and exports, so the film is one step of an edit, not a separate trip to another program.</p>
+
+  <BeforeAfter before="/img/film/1020-base.webp" after="/img/film/1020-portra400.webp"
+               beforeLabel="Digital" afterLabel="Portra 400"
+               alt="A pine tree in front of a glass tower in Osaka, rendered on Kodak Portra 400 in Film Labor"
+               caption="The same RAW file, before and after Film Labor. Drag to compare." />
+
+  <p>What that looks like in practice:</p>
+  <ul>
+    <li><strong>More than twenty real stocks</strong>: Portra, Gold, Ektar, Fuji Pro 400H, Superia, Velvia, Provia, Kodachrome, Ektachrome, the Vision3 cine films and Tri-X, plus a few films of our own.</li>
+    <li><strong>Every stage has a card and can be switched off</strong>, and clicking a card shows the picture at that point, so you can see the negative before you see the print.</li>
+    <li><strong>A ring-around</strong> under the image renders your frame either side of the current setting, the way a darkroom printer judged a correction.</li>
+    <li><strong>The format you pretend to shoot on</strong>, from Super 8 to 4×5, scales the grain and halation to the frame as real film does.</li>
+    <li><strong>Looks are saved per version</strong> of a photo and can be applied to a whole selection at once.</li>
+  </ul>
+
+  <FilmGrid cols={3} alt="The same pine tree in Osaka on six film stocks in Film Labor"
+    tiles={[
+      { src: "/img/film/1020-portra400-tile.webp", label: "Portra 400", note: "Kodak · negative" },
+      { src: "/img/film/1020-gold200.webp", label: "Gold 200", note: "Kodak · negative" },
+      { src: "/img/film/1020-ektar100.webp", label: "Ektar 100", note: "Kodak · negative" },
+      { src: "/img/film/1020-pro400h.webp", label: "Pro 400H", note: "Fuji · negative" },
+      { src: "/img/film/1020-superia400.webp", label: "Superia 400", note: "Fuji · negative" },
+      { src: "/img/film/1020-velvia50.webp", label: "Velvia 50", note: "Fuji · slide" },
+    ]}
+    caption="One RAW file, six films at full strength, rendered in Film Labor with nothing else changed." />
+
+  <h2>Which should you use?</h2>
+  <ul>
+    <li><strong>You want the reference and enjoy tinkering:</strong> spektrafilm itself.</li>
+    <li><strong>You edit in darktable:</strong> its spektrafilm module.</li>
+    <li><strong>You want a film look as part of a normal Mac RAW workflow,</strong> with culling, a library and export in the same app: Film Labor in Chili RAW.</li>
+  </ul>
+  <p>None of these is a roll of film, and the people building them would be the first to say so. But all of them behave more like film than a preset ever will, and that is the part that makes a picture stop looking like a digital file with a filter on it.</p>
+  <p class="art-cta">Film Labor is part of <a href="/pro/">Chili RAW Pro</a>. Culling, the catalogue, the full develop pipeline and your own LUTs are free. <a href="/download/">Download Chili RAW</a> and try Film Labor on your own RAW files.</p>
+</Article>
+
+<style>
+  .chain-svg { width: 100%; height: auto; }
+  .chain-svg .c-box { fill: oklch(0.2 0.004 80); stroke: oklch(0.32 0.004 80); }
+  .chain-svg .c-end { stroke: oklch(0.82 0.13 85); }
+  .chain-svg .c-t { fill: oklch(0.96 0.003 80); letter-spacing: 0.1em; }
+  .chain-svg .c-s { fill: oklch(0.55 0.003 80); font-size: 11px; }
+  .chain-svg .c-arrow { stroke: oklch(0.82 0.13 85); stroke-width: 2; fill: none; marker-end: none; }
+  .opt-table { display: flex; flex-direction: column; border: 1px solid var(--border-soft); border-radius: 10px; overflow: hidden; }
+  .ot-row { display: grid; grid-template-columns: 1fr 1.6fr 1.6fr; gap: 14px; padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: var(--dim); }
+  .ot-row + .ot-row { border-top: 1px solid var(--border-soft); }
+  .ot-head { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); background: oklch(0.19 0.004 80); }
+  @media (max-width: 620px) { .ot-row { grid-template-columns: 1fr; gap: 4px; } .ot-head { display: none; } }
+</style>

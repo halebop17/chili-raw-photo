@@ -1,0 +1,62 @@
+---
+import Article from "../../layouts/Article.astro";
+import BeforeAfter from "../../components/BeforeAfter.astro";
+import FilmGrid from "../../components/FilmGrid.astro";
+---
+<Article slug="cinematic-night-photo-edit"
+         description="How to edit night photos for a cinematic film look: white balance for street light, a tungsten film, halation around the lights, then bloom and grain.">
+  <p>Night photos are where digital looks most digital. The street lights are clean points, the shadows are noisy or crushed, and everything is the orange of sodium and LED. The cinematic night look people chase, with glowing lights, cool shadows and warm practicals, comes from film, and specifically from films made for artificial light.</p>
+  <p>Here is how to edit a night street towards that look, step by step, on one RAW file from Tokyo.</p>
+
+  <BeforeAfter before="/img/film/373-base.webp" after="/img/film/373-ghost800t-halo-bloom.webp"
+               beforeLabel="Digital" afterLabel="Film"
+               alt="A red car parked on a lit shopping street in Tokyo at night, edited with a tungsten film, halation and a touch of bloom"
+               caption="The base edit and the finished film look. Drag to compare." />
+
+  <h2>Start with the light, not the look</h2>
+  <p>Get the photo right first. At night that mostly means two things.</p>
+  <ul>
+    <li><strong>Protect the lights.</strong> Bring Highlights down until the signs and shop windows hold some detail. A light that is clipped flat white has nothing left to glow with later.</li>
+    <li><strong>Do not lift the shadows too far.</strong> Night is supposed to be dark. Lifting the shadows mostly lifts noise and turns black into grey.</li>
+  </ul>
+  <p>Leave white balance near what the camera recorded for now. The film you choose next will decide how warm the lights end up, and correcting first and then adding a tungsten film means doing the same job twice.</p>
+
+  <h2>Use a film made for the dark</h2>
+  <p>Ordinary film is balanced for daylight, so under street lights everything goes orange. Cinema film was also made in a tungsten-balanced version, the "T" in names like 500T, for shooting under studio and street lamps. Under artificial light it keeps the lights warm without turning the whole frame orange, and its shadows come out cool by comparison. That contrast between warm lights and cool shadows is most of the cinematic look.</p>
+  <FilmGrid cols={2} alt="The Tokyo street on three night films"
+    tiles={[
+      { src: "/img/film/373-base.webp", label: "The base edit", note: "digital" },
+      { src: "/img/film/373-portra800.webp", label: "Portra 800", note: "daylight film, rated fast" },
+      { src: "/img/film/373-vision500t.webp", label: "Vision3 500T", note: "tungsten cinema film" },
+      { src: "/img/film/373-ghost800t.webp", label: "Ghost 800T", note: "cool shadows, warm lights, deep blacks" },
+    ]} />
+  <p><strong>Vision3 500T</strong> is the real cinema stock and the gentler choice. <strong>Ghost 800T</strong> is one of Chili RAW's own films, made for city nights with deeper blacks. <strong>Portra 800</strong> is the stills option if you want people to look natural, and it comes with Kodak's own pushed versions at 1600 and 3200 for very dark scenes.</p>
+
+  <h2>Halation: the glow around the lights</h2>
+  <p>The thing people most often mean by "film at night" is halation: a soft red-orange halo around every bright light. On film it happens because bright light passes through the emulsion, bounces off the back of the film and exposes it again. A famous cinema-derived stills film sold with its anti-halation layer removed made the effect so recognisable that "the CineStill look" is now a search term of its own.</p>
+  <FilmGrid cols={2} alt="Close-ups of the lit signs with and without halation"
+    tiles={[
+      { src: "/img/film/crop-373-base.webp", label: "Digital", note: "clean, hard edges" },
+      { src: "/img/film/crop-373-ghost800t.webp", label: "Film, no halation", note: "Ghost 800T" },
+      { src: "/img/film/crop-373-ghost800t-halo.webp", label: "Film with halation", note: "35 mm frame" },
+      { src: "/img/film/crop-373-ghost800t-super8.webp", label: "The same halation, Super 8", note: "a smaller frame, a bigger glow" },
+    ]}
+    caption="Crops at full size. Halation only forms around the brightest things in the frame." />
+  <p>Two tips. Halation should be subtle; set it, then switch it off and on and make sure you miss it. And the frame size changes it: the same glow on a small frame like Super 8 looks much larger than on 35 mm. There is a full explanation in <a href="/articles/halation/">our article on halation</a>.</p>
+
+  <h2>A little bloom, a little grain</h2>
+  <p>Two last touches. <strong>Bloom</strong> is the lens, not the film: a soft, neutral spread of light around bright areas, like a diffusion filter or an older lens. A small amount makes a night frame feel atmospheric; a large amount makes it look foggy. <strong>Grain</strong> at night should be visible but not loud, because a fast film is grainy, and pushing it makes it grainier still.</p>
+  <FilmGrid cols={2} alt="The finished night edit with and without grain and bloom"
+    tiles={[
+      { src: "/img/film/373-ghost800t-halo-bloom.webp", label: "Halation and bloom", note: "the frame above" },
+      { src: "/img/film/373-ghost800t-finished.webp", label: "Plus grain", note: "35 mm, a fast film" },
+    ]} />
+
+  <h2>In Chili RAW</h2>
+  <p>All of this is <a href="/features/film-labor/">Film Labor</a>, in the order it happened on film. <strong>Lens</strong> holds Bloom and its Spread. <strong>Negative</strong> is the stock, with the film's exposure, Temp and Tint. <strong>Halation</strong> has Amount, Size, Bounce and Decay; <strong>Grain</strong> follows the stock and the format. Pick the format, from Super 8 to 4×5, and both scale with it.</p>
+  <p>A night street with real light sources shows halation strongly; a flat, evenly lit frame shows very little, and that is the film behaving correctly. Try it on a frame with signs, lamps or headlights.</p>
+
+  <h2>Without Film Labor</h2>
+  <p>The free tools get you the colour, if not the glow. In Develop, cool the white balance a little so the lights stay warm while the rest of the frame cools, push the shadows towards teal and the highlights towards amber with the grading wheels, keep AgX tone mapping so the signs roll off gently, and add a little grain. What you will not get is light that glows only where the light was, which is what makes a night frame read as film.</p>
+  <p class="art-cta">Film Labor is part of <a href="/pro/">Chili RAW Pro</a>. White balance, grading, tone mapping and grain are free. <a href="/download/">Download Chili RAW</a> and try it on your own night shots.</p>
+</Article>

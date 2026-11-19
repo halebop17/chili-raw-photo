@@ -1,0 +1,95 @@
+---
+import Article from "../../layouts/Article.astro";
+import FilmGrid from "../../components/FilmGrid.astro";
+---
+<Article slug="film-presets-look-wrong"
+         description="Why a Portra or film preset looks great on one photo and wrong on the next, what actually breaks in sun, shade and underexposure, and how to fix it.">
+  <p>You buy a film preset, or download one, because the sample photos look beautiful. You put it on your own pictures and it looks great on one, strange on the next and muddy on the third. So you start nudging sliders, and ten minutes later you have a warm photo that looks like neither your original nor the film.</p>
+  <p>That is not bad luck and it is usually not a bad preset. It is what a preset is. Here is why it happens, shown on three photos taken on the same Tokyo afternoon, and what to do about it.</p>
+
+  <h2>A preset is a fixed answer</h2>
+  <p>A film preset or LUT is a list of instructions: this shade becomes that shade. Its author built it by looking at their own example photos and adjusting until those looked right. The instructions are fixed, so they only give the intended result when your photo arrives looking like the author's did, with the same exposure, the same light and the same camera rendering.</p>
+  <figure>
+    <svg viewBox="0 0 720 300" role="img" aria-label="A preset curve with three photos landing on different parts of it" class="curve-svg">
+      <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">
+        <rect x="70" y="20" width="420" height="230" class="cv-frame"/>
+        <path d="M70 214 C 150 200, 215 158, 280 135 S 430 70, 490 62" class="cv-curve"/>
+        <path d="M70 250 L490 20" class="cv-ident"/>
+        <rect x="100" y="20" width="70" height="230" class="cv-band cv-a"/>
+        <rect x="235" y="20" width="90" height="230" class="cv-band cv-b"/>
+        <rect x="390" y="20" width="80" height="230" class="cv-band cv-c"/>
+        <text x="135" y="272" text-anchor="middle" class="cv-l">shade</text>
+        <text x="280" y="272" text-anchor="middle" class="cv-l">the sample photos</text>
+        <text x="430" y="272" text-anchor="middle" class="cv-l">hard sun</text>
+        <text x="280" y="292" text-anchor="middle" class="cv-s">brightness going in</text>
+        <text x="56" y="135" text-anchor="middle" transform="rotate(-90 56 135)" class="cv-s">coming out</text>
+        <text x="520" y="70" class="cv-l">what the preset does</text>
+        <text x="520" y="88" class="cv-s">close to no change in the</text>
+        <text x="520" y="104" class="cv-s">middle; lifts the blacks and</text>
+        <text x="520" y="120" class="cv-s">holds down the whites</text>
+        <text x="520" y="160" class="cv-l cv-dim">dotted line</text>
+        <text x="520" y="178" class="cv-s">no change at all</text>
+      </g>
+    </svg>
+    <figcaption class="art-cap">A preset bends some brightnesses more than others. Where your photo sits on that bend decides what it does to it.</figcaption>
+  </figure>
+  <p>Light changes where your picture sits on that curve. A photo in shade sits low, one in hard sun spreads all the way to the top, and an underexposed frame has slid down it. Each one gets a different part of the preset, so each one gets a different look. Colour works the same way: a warm shift that suits neutral daylight piles on top of light that is already warm.</p>
+
+  <h2>Three kinds of light, one preset</h2>
+  <p>To show it, we made a deliberately ordinary "warm film" preset of the kind you find everywhere: lifted blacks, softened whites, a warm shift and olive greens. Here it is on three photos with nothing else changed.</p>
+  <FilmGrid cols={3} alt="A generic warm film preset on three Tokyo photos"
+    tiles={[
+      { src: "/img/film/21-lut.webp", label: "Hard sun", note: "shadows go grey and flat" },
+      { src: "/img/film/36-lut.webp", label: "Under the tracks", note: "warm light gets warmer" },
+      { src: "/img/film/703-lut.webp", label: "Soft daylight", note: "the light presets are shown off in" },
+    ]}
+    caption="One preset, three photos. It suits the soft, even light, and drifts in the others." />
+  <p>On the wall in soft light it looks fine, because soft, even light is what presets are usually shown off in. In hard sun the deep shadows of the street are lifted into a flat grey, and under the railway tracks the warm shift lands on lights that were already warm. None of it is dramatic. It is just three slightly different looks where you wanted one.</p>
+  <p>Now the same three photos through a film model, Portra 400 in Film Labor, again with nothing else changed:</p>
+  <FilmGrid cols={3} alt="Portra 400 in Film Labor on the same three Tokyo photos"
+    tiles={[
+      { src: "/img/film/21-portra400.webp", label: "Hard sun", note: "Portra 400" },
+      { src: "/img/film/36-portra400.webp", label: "Under the tracks", note: "Portra 400" },
+      { src: "/img/film/703-portra400.webp", label: "Soft daylight", note: "Portra 400" },
+    ]}
+    caption="The same three photos through Portra 400. Different pictures, but recognisably one film." />
+  <p>The film does not make the three photos identical, and it should not. What it does is treat each one the way the film would have treated that light, so they read as three frames from one roll.</p>
+
+  <h2>Underexpose by a stop and a half</h2>
+  <p>Exposure is where the difference is clearest. Here is the sunny street made a stop and a half darker before either look goes on.</p>
+  <FilmGrid cols={3} alt="A close-up of the crossing, underexposed, with a preset and with Portra 400"
+    tiles={[
+      { src: "/img/film/crop-21-under-lut.webp", label: "Preset, −1.5 stops", note: "a darker copy of the same look" },
+      { src: "/img/film/crop-21-under-portra400.webp", label: "Portra 400, −1.5 stops", note: "a thin negative: heavier, colder shadows" },
+      { src: "/img/film/crop-21-under-portra400-filmexp.webp", label: "Portra 400, film exposure +1.5", note: "rated back up, as you would rate a roll" },
+    ]} />
+  <p>The preset simply gets darker: it has no idea anything changed. The film renders what an underexposed negative looks like, with denser, cooler shadows. Then you can rate it back up with the film's own exposure, the way you would have rated a roll in the camera.</p>
+  <p>That matters for more than rescue. Once the look responds to exposure, exposure becomes a creative control again. Overexpose a negative film and it goes airy and pastel; underexpose it and it gets moody and heavy. A preset can only ever give you one of those, whichever its author tuned it for.</p>
+
+  <h2>What to do with the presets you already own</h2>
+  <p>Presets are still useful. A few habits make them behave:</p>
+  <ul>
+    <li><strong>Correct first, then apply.</strong> Set exposure and white balance so your photo looks like a normal, neutral version of itself. That puts it closer to the photos the preset was made for.</li>
+    <li><strong>Turn it down.</strong> Most presets are tuned to show off. Chili RAW's LUTs have a Strength slider for exactly this; 50 to 70 % is often right.</li>
+    <li><strong>Mind the tone curve.</strong> A LUT that emulates a film print already contains a contrast curve. Set Tone Mapping to Minimal so it is not stacked on top of another one.</li>
+    <li><strong>Judge it on several photos</strong> from different light before you decide you like it.</li>
+  </ul>
+
+  <h2>Or use a film that reacts</h2>
+  <p>The longer fix is a look that is not a fixed answer. <a href="/features/film-labor/">Film Labor</a> renders your photo through a model of the film itself: the light reaching the negative, development, halation and grain, then a print or a lab scan. Change the exposure and it responds like film; change the light and it renders that light the way the stock would have. <a href="/articles/how-to-edit-photos-to-look-like-film/">How to edit photos to look like film</a> walks through the whole order, and <a href="/articles/film-emulation-vs-luts/">why a LUT is not a film look</a> goes deeper into what a LUT can and cannot hold.</p>
+  <p class="art-cta">Film Labor is part of <a href="/pro/">Chili RAW Pro</a>. LUTs, with their Strength slider, are free. <a href="/download/">Download Chili RAW</a> and try both on the same photos.</p>
+</Article>
+
+<style>
+  .curve-svg { width: 100%; height: auto; }
+  .curve-svg .cv-frame { fill: oklch(0.19 0.004 80); stroke: oklch(0.3 0.004 80); }
+  .curve-svg .cv-curve { fill: none; stroke: oklch(0.82 0.13 85); stroke-width: 3; }
+  .curve-svg .cv-ident { stroke: oklch(0.45 0.003 80); stroke-dasharray: 4 5; }
+  .curve-svg .cv-band { opacity: 0.16; }
+  .curve-svg .cv-a { fill: oklch(0.65 0.12 250); }
+  .curve-svg .cv-b { fill: oklch(0.82 0.13 85); opacity: 0.22; }
+  .curve-svg .cv-c { fill: oklch(0.75 0.15 40); }
+  .curve-svg .cv-l { fill: oklch(0.96 0.003 80); }
+  .curve-svg .cv-dim { fill: oklch(0.6 0.003 80); }
+  .curve-svg .cv-s { fill: oklch(0.55 0.003 80); }
+</style>

@@ -1,0 +1,82 @@
+---
+import Article from "../../layouts/Article.astro";
+import BeforeAfter from "../../components/BeforeAfter.astro";
+import FilmGrid from "../../components/FilmGrid.astro";
+---
+<Article slug="kodak-vs-fuji-film-look"
+         description="Kodak or Fuji colours for your photo? Portra, Gold, Ektar, Pro 400H, Superia, Velvia and Provia on the same RAW files, and how to choose between them.">
+  <p>Ask film photographers whether Kodak or Fuji has the better colour and you will get a long argument and no answer. The useful question is a smaller one: which of them suits the photo in front of you? A film that is perfect for a portrait in shade can be wrong for a green valley at noon.</p>
+  <p>So instead of describing the films, here they are on the same two RAW files: a river in Kyoto with people, water, stones and a green hillside, and a pine tree in Osaka against a blue sky. Every render is the same base edit through a different stock in Chili RAW's Film Labor at full strength, and nothing else.</p>
+
+  <h2>The short version</h2>
+  <div class="kf-table" role="table" aria-label="Kodak and Fuji film looks compared">
+    <div class="kf-row kf-head" role="row"><span role="columnheader">If the photo has…</span><span role="columnheader">Try</span><span role="columnheader">Why</span></div>
+    <div class="kf-row" role="row"><span role="cell">People, skin, soft light</span><span role="cell"><strong>Portra 160 or 400</strong></span><span role="cell">Designed for portraits: even skin, gentle contrast, highlights that fade instead of clipping</span></div>
+    <div class="kf-row" role="row"><span role="cell">Sun, warmth, summer</span><span role="cell"><strong>Gold 200</strong></span><span role="cell">Warmer ground and skin, a nostalgic everyday look</span></div>
+    <div class="kf-row" role="row"><span role="cell">Detail and clean colour</span><span role="cell"><strong>Ektar 100</strong></span><span role="cell">Crisp and saturated without going warm</span></div>
+    <div class="kf-row" role="row"><span role="cell">Greens, water, overcast</span><span role="cell"><strong>Pro 400H</strong></span><span role="cell">Cool, turquoise water and fresh greens</span></div>
+    <div class="kf-row" role="row"><span role="cell">A quieter, cooler mood</span><span role="cell"><strong>Superia 400, C200</strong></span><span role="cell">Muted colour with a lilac or pale cast</span></div>
+    <div class="kf-row" role="row"><span role="cell">Landscapes that should sing</span><span role="cell"><strong>Velvia 50, Provia 100F</strong></span><span role="cell">Slide film: deep blues and dense greens; Provia is the calmer of the two</span></div>
+  </div>
+
+  <h2>Kodak's colour negatives</h2>
+  <p>The Kodak negatives here share a family resemblance: soft highlights and colour that leans natural rather than vivid. The differences are in temperature and punch.</p>
+  <FilmGrid cols={3} alt="The Arashiyama river on five Kodak films"
+    tiles={[
+      { src: "/img/film/557-portra160.webp", label: "Portra 160", note: "the softest, slightly warm" },
+      { src: "/img/film/557-portra400.webp", label: "Portra 400", note: "soft and natural" },
+      { src: "/img/film/557-gold200.webp", label: "Gold 200", note: "warm ground, teal water" },
+      { src: "/img/film/557-ektar100.webp", label: "Ektar 100", note: "clean and crisp" },
+      { src: "/img/film/557-ultramax400.webp", label: "Ultramax 400", note: "cooler here than its name suggests" },
+      { src: "/img/film/557-base-tile.webp", label: "The digital file", note: "for comparison" },
+    ]} />
+  <p><strong>Portra</strong> is the safe choice when there are people in the frame. It keeps skin even and does not punish a bright sky. <strong>Gold 200</strong> is the one to reach for when you want warmth and a bit of nostalgia. <strong>Ektar 100</strong> is Kodak at its cleanest, good for landscapes and travel where you want detail and colour without a tint. If Portra is the look you are after, <a href="/articles/portra-400-look/">our Portra 400 article</a> goes into it in detail.</p>
+
+  <h2>Fuji's colour negatives</h2>
+  <p>On the same frame the Fuji negatives move the water away from Kodak's grey-blue. Pro 400H pushes it towards turquoise, Superia towards lilac, and C200 stays pale.</p>
+  <FilmGrid cols={3} alt="The Arashiyama river on three Fuji films"
+    tiles={[
+      { src: "/img/film/557-pro400h.webp", label: "Pro 400H", note: "cool, turquoise water" },
+      { src: "/img/film/557-superia400.webp", label: "Superia 400", note: "muted, lilac blues" },
+      { src: "/img/film/557-c200.webp", label: "C200", note: "pale and light" },
+    ]} />
+  <p><strong>Pro 400H</strong> is the Fuji most people mean when they talk about "the Fuji look": cool, airy and green, much loved for weddings and outdoor portraits. <strong>Superia 400</strong> and <strong>C200</strong> are everyday films with a quieter, slightly cool palette that suits city streets and grey days.</p>
+
+  <h2>Slide film: Velvia and Provia</h2>
+  <p>Slide film is not printed or scanned from a negative. It is the finished positive, viewed directly, so it has less latitude and much more colour. It rewards a photo with strong colour and good light.</p>
+  <BeforeAfter before="/img/film/557-provia100f.webp" after="/img/film/557-velvia50.webp"
+               beforeLabel="Provia 100F" afterLabel="Velvia 50"
+               alt="The Arashiyama river on Fuji Velvia 50 and Provia 100F slide films" />
+  <p><strong>Velvia 50</strong> is the classic landscape slide: deep blues, dense greens and a lot of contrast. <strong>Provia 100F</strong> gives you slide-film colour with a more natural hand.</p>
+
+  <h2>Same films, a different photo</h2>
+  <p>A stock's character shows differently depending on what is in front of it. On a blue sky and a dark pine the differences are mostly in the sky.</p>
+  <FilmGrid cols={3} alt="A pine tree in Osaka on six film stocks"
+    tiles={[
+      { src: "/img/film/1020-portra400-tile.webp", label: "Portra 400", note: "pale, soft sky" },
+      { src: "/img/film/1020-gold200.webp", label: "Gold 200", note: "warmer greens" },
+      { src: "/img/film/1020-ektar100.webp", label: "Ektar 100", note: "saturated cyan sky" },
+      { src: "/img/film/1020-pro400h.webp", label: "Pro 400H", note: "bright cyan, fresh greens" },
+      { src: "/img/film/1020-superia400.webp", label: "Superia 400", note: "quiet, lilac sky" },
+      { src: "/img/film/1020-velvia50.webp", label: "Velvia 50", note: "deep blue, dark greens" },
+    ]}
+    caption="The same pine tree on six films. Most of the difference between them is in the sky." />
+
+  <h2>How to choose on your own photo</h2>
+  <ol>
+    <li><strong>Start from a neutral base edit:</strong> exposure and white balance, no grading. <a href="/articles/how-to-edit-photos-to-look-like-film/">How to edit photos to look like film</a> explains why.</li>
+    <li><strong>Look at your photo on every stock at once.</strong> In Film Labor, set the ring-around tray under the image to the Negative axis and it shows your frame on each film, side by side.</li>
+    <li><strong>Judge the part of the photo that matters.</strong> Skin for a portrait, the sky for a landscape, the lights for a night scene. That is where the films differ most.</li>
+    <li><strong>Then set the film's exposure.</strong> A negative overexposed by a stop looks softer and more pastel, on any of these.</li>
+  </ol>
+  <p>Night photos are a different question, with films made for tungsten light. We cover those in <a href="/articles/cinematic-night-photo-edit/">how to edit night photos for a cinematic film look</a>.</p>
+  <p class="art-cta">Film Labor is part of <a href="/pro/">Chili RAW Pro</a>. The develop pipeline, grading and your own LUTs are free. <a href="/download/">Download Chili RAW</a> and put your own photos through every stock.</p>
+</Article>
+
+<style>
+  .kf-table { display: flex; flex-direction: column; border: 1px solid var(--border-soft); border-radius: 10px; overflow: hidden; }
+  .kf-row { display: grid; grid-template-columns: 1.1fr 1fr 2fr; gap: 14px; padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: var(--dim); }
+  .kf-row + .kf-row { border-top: 1px solid var(--border-soft); }
+  .kf-head { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); background: oklch(0.19 0.004 80); }
+  @media (max-width: 620px) { .kf-row { grid-template-columns: 1fr; gap: 4px; } .kf-head { display: none; } }
+</style>

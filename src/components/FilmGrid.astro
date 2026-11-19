@@ -1,0 +1,30 @@
+---
+// A labelled grid of renders of one frame: one film per tile.
+import { size } from "../lib/images";
+interface Tile { src: string; label: string; note?: string }
+interface Props { tiles: Tile[]; alt: string; cols?: 2 | 3; caption?: string }
+const { tiles, alt, cols = 3, caption } = Astro.props;
+const dims = await Promise.all(tiles.map((t) => size(t.src)));
+---
+<figure class="fg">
+  <div class:list={["fg-grid", `fg-${cols}`]}>
+    {tiles.map((t, i) => (
+      <div class="fg-tile">
+        <img src={t.src} alt={`${alt}: ${t.label}`} width={dims[i]?.width} height={dims[i]?.height} loading="lazy" decoding="async" />
+        <div class="fg-label"><strong>{t.label}</strong>{t.note && <span>{t.note}</span>}</div>
+      </div>
+    ))}
+  </div>
+  {caption && <figcaption class="art-cap">{caption}</figcaption>}
+</figure>
+
+<style>
+  .fg { margin: 10px 0; }
+  .fg-grid { display: grid; gap: 10px; }
+  .fg-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fg-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (max-width: 620px) { .fg-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .fg-tile img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border-soft); }
+  .fg-label { margin-top: 7px; font-family: var(--mono); font-size: 11.5px; line-height: 1.5; color: var(--faint); display: flex; flex-direction: column; }
+  .fg-label strong { color: var(--text); font-weight: 500; }
+</style>

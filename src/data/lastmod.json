@@ -1,55 +1,75 @@
 {
  "/": {
-  "date": "2026-11-14",
-  "hash": "f102dd423a9cb031"
+  "date": "2026-11-20",
+  "hash": "654f40e9e87d83fa"
  },
  "/ai/": {
   "date": "2026-11-14",
   "hash": "bc5cffa3b288d531"
  },
  "/articles/": {
-  "date": "2026-10-25",
-  "hash": "bbfbd7fee9c253b0"
+  "date": "2026-11-20",
+  "hash": "345a5a9e72f0248b"
+ },
+ "/articles/cinematic-night-photo-edit/": {
+  "date": "2026-11-20",
+  "hash": "71f45f1364d182ff"
  },
  "/articles/compressed-dng/": {
   "date": "2026-11-14",
   "hash": "d3d4dcb02df88193"
  },
  "/articles/cull-photos-faster/": {
-  "date": "2026-11-14",
-  "hash": "4475aa8abff2c638"
+  "date": "2026-11-20",
+  "hash": "ebc54274dd45ec4f"
  },
  "/articles/film-emulation-vs-luts/": {
-  "date": "2026-11-14",
-  "hash": "4991fbdc8490b18c"
+  "date": "2026-11-20",
+  "hash": "79a535752b9bb426"
+ },
+ "/articles/film-presets-look-wrong/": {
+  "date": "2026-11-20",
+  "hash": "24661128d0b5af0e"
  },
  "/articles/geotag-photos-mac/": {
-  "date": "2026-11-14",
-  "hash": "cd9c20073de56d32"
+  "date": "2026-11-20",
+  "hash": "b965d8b8c86cf345"
  },
  "/articles/halation/": {
-  "date": "2026-11-14",
-  "hash": "16ca34f9b63552ad"
+  "date": "2026-11-20",
+  "hash": "86981a5ceef6de09"
+ },
+ "/articles/how-to-edit-photos-to-look-like-film/": {
+  "date": "2026-11-20",
+  "hash": "ed224f1cdca1c4b2"
+ },
+ "/articles/kodak-vs-fuji-film-look/": {
+  "date": "2026-11-20",
+  "hash": "5a2c085ba4d37004"
  },
  "/articles/lightroom-alternatives-mac/": {
-  "date": "2026-11-14",
-  "hash": "7ed5f0a14988e4e0"
+  "date": "2026-11-20",
+  "hash": "99ba9a6a3fbdc16e"
  },
  "/articles/portra-400-look/": {
-  "date": "2026-11-14",
-  "hash": "cb6ac4c38e2f0781"
+  "date": "2026-11-20",
+  "hash": "4230a93469bdcc42"
  },
  "/articles/raw-vs-jpeg/": {
-  "date": "2026-11-14",
-  "hash": "3f46296fd2305af1"
+  "date": "2026-11-20",
+  "hash": "18fa6a42b449b3ad"
  },
  "/articles/recover-blown-highlights/": {
-  "date": "2026-11-14",
-  "hash": "6c3a29c88bfe08d5"
+  "date": "2026-11-20",
+  "hash": "b4e18dcb3c8cc8ad"
  },
  "/articles/remove-sensor-dust/": {
-  "date": "2026-11-14",
-  "hash": "69944940e8b27195"
+  "date": "2026-11-20",
+  "hash": "90783e8da47a0e7b"
+ },
+ "/articles/spektrafilm-mac/": {
+  "date": "2026-11-20",
+  "hash": "07aeac35d8d7ba1f"
  },
  "/articles/whats-next/": {
   "date": "2026-10-08",
@@ -60,36 +80,36 @@
   "hash": "cf5d63a8c60bed5c"
  },
  "/articles/xmp-sidecar-files/": {
-  "date": "2026-11-14",
-  "hash": "1374a5e4026ed243"
+  "date": "2026-11-20",
+  "hash": "a9cb90cb35f95e6f"
  },
  "/changelog/": {
-  "date": "2026-11-15",
-  "hash": "d9cc12348fbd374a"
+  "date": "2026-11-20",
+  "hash": "61b850dc6a27be13"
  },
  "/changelog/2026-q1/": {
-  "date": "2026-11-15",
-  "hash": "f419f7cae4a5a310"
+  "date": "2026-11-20",
+  "hash": "d0d40e60df01af68"
  },
  "/changelog/2026-q2/": {
-  "date": "2026-11-15",
-  "hash": "f7b129a4bf6c48a5"
+  "date": "2026-11-20",
+  "hash": "2cc4bf3c103d5e90"
  },
  "/changelog/2026-q3/": {
-  "date": "2026-11-15",
-  "hash": "84b1636ab2011937"
+  "date": "2026-11-20",
+  "hash": "19543b94bafa6bfd"
  },
  "/changelog/2026-q4/": {
-  "date": "2026-11-15",
-  "hash": "c1a70fa0d76cb7f7"
+  "date": "2026-11-20",
+  "hash": "868a4d21e4a9a216"
  },
  "/contact/": {
   "date": "2026-11-12",
   "hash": "94c5dd9c20b94dda"
  },
  "/download/": {
-  "date": "2026-11-15",
-  "hash": "858638a302e9374d"
+  "date": "2026-11-20",
+  "hash": "44ef667acb56e206"
  },
  "/features/": {
   "date": "2026-11-14",

@@ -1,0 +1,108 @@
+---
+import Article from "../../layouts/Article.astro";
+import BeforeAfter from "../../components/BeforeAfter.astro";
+import FilmGrid from "../../components/FilmGrid.astro";
+---
+<Article slug="how-to-edit-photos-to-look-like-film"
+         description="How to edit digital photos to look like film: the base edit, choosing a stock, print or scan, exposing the film, then grain and halation, in that order.">
+  <p>Most attempts to make a digital photo look like film go wrong in the same way. They start with the look: a preset, a LUT, a warm tint and some grain. Then they spend twenty minutes correcting the photo underneath it, and by the end the film look has been corrected away.</p>
+  <p>Editing photos to look like film works better the other way round. Film was a process with an order to it, and if you follow the same order the look holds together. Here it is, step by step, on one RAW file from Arashiyama in Kyoto.</p>
+
+  <BeforeAfter before="/img/film/557-base.webp" after="/img/film/557-portra400-big.webp"
+               beforeLabel="Digital" afterLabel="Portra 400"
+               alt="Three people in kimono on the bank of the Katsura river in Arashiyama, rendered on Kodak Portra 400"
+               caption="Where we are going. The same RAW file, before and after. Drag to compare." />
+
+  <h2>The order of a film edit</h2>
+  <figure>
+    <svg viewBox="0 0 720 210" role="img" aria-label="The six steps of a film edit, in order" class="steps-svg">
+      <g font-family="JetBrains Mono, ui-monospace, monospace" text-anchor="middle">
+        <g transform="translate(0,0)"><rect x="4" y="18" width="108" height="120" rx="10" class="s-box"/><text x="58" y="50" class="s-n">1</text><text x="58" y="82" class="s-t">BASE</text><text x="58" y="100" class="s-t">EDIT</text><text x="58" y="124" class="s-s">exposure, WB</text></g>
+        <g transform="translate(120,0)"><rect x="4" y="18" width="108" height="120" rx="10" class="s-box s-film"/><text x="58" y="50" class="s-n">2</text><text x="58" y="82" class="s-t">THE</text><text x="58" y="100" class="s-t">FILM</text><text x="58" y="124" class="s-s">the stock</text></g>
+        <g transform="translate(240,0)"><rect x="4" y="18" width="108" height="120" rx="10" class="s-box s-film"/><text x="58" y="50" class="s-n">3</text><text x="58" y="82" class="s-t">PRINT</text><text x="58" y="100" class="s-t">OR SCAN</text><text x="58" y="124" class="s-s">paper or lab</text></g>
+        <g transform="translate(360,0)"><rect x="4" y="18" width="108" height="120" rx="10" class="s-box s-film"/><text x="58" y="50" class="s-n">4</text><text x="58" y="82" class="s-t">EXPOSE</text><text x="58" y="100" class="s-t">THE FILM</text><text x="58" y="124" class="s-s">rate it</text></g>
+        <g transform="translate(480,0)"><rect x="4" y="18" width="108" height="120" rx="10" class="s-box s-film"/><text x="58" y="50" class="s-n">5</text><text x="58" y="82" class="s-t">GRAIN</text><text x="58" y="100" class="s-t">GLOW</text><text x="58" y="124" class="s-s">texture, light</text></g>
+        <g transform="translate(600,0)"><rect x="4" y="18" width="112" height="120" rx="10" class="s-box"/><text x="60" y="50" class="s-n">6</text><text x="60" y="82" class="s-t">HOW</text><text x="60" y="100" class="s-t">MUCH</text><text x="60" y="124" class="s-s">strength</text></g>
+        <path d="M124 170H596" class="s-line"/><text x="360" y="196" class="s-s">steps 2 to 5 are the film itself: do them in this order, every time</text>
+      </g>
+    </svg>
+  </figure>
+
+  <h2>Step 1: a clean base edit</h2>
+  <p>Fix the photograph before you add any film to it. Set the exposure so the brightest part you care about is not clipped, set a sensible white balance, pull back highlights or lift shadows if the frame needs it, then crop and straighten. That is all.</p>
+  <p>Leave out everything that changes the colour or the character of the picture: colour grading, LUTs, strong vibrance, creative curves, vignettes and grain. The film is going to do those jobs, and it does them differently in every part of the frame. If you grade first, you are asking the film to render something that is already graded.</p>
+  <FilmGrid cols={2} alt="Arashiyama river scene"
+    tiles={[
+      { src: "/img/film/557-base-tile.webp", label: "The base edit", note: "exposure and white balance only" },
+      { src: "/img/film/557-portra400.webp", label: "Portra 400 on top", note: "nothing else changed" },
+    ]} />
+
+  <h2>Step 2: choose the film, not a filter</h2>
+  <p>A film stock is a whole way of seeing: how it holds highlights, what it does to skin, whether greens go olive or emerald, what colour the water turns. That is why the choice matters more than any single slider. Pick the stock first and judge everything else on top of it.</p>
+  <FilmGrid cols={3} alt="The Arashiyama scene on six film stocks"
+    tiles={[
+      { src: "/img/film/557-portra400.webp", label: "Portra 400", note: "soft, natural, forgiving" },
+      { src: "/img/film/557-gold200.webp", label: "Gold 200", note: "warm ground, teal water" },
+      { src: "/img/film/557-ektar100.webp", label: "Ektar 100", note: "clean and crisp" },
+      { src: "/img/film/557-pro400h.webp", label: "Pro 400H", note: "cool, turquoise water" },
+      { src: "/img/film/557-superia400.webp", label: "Superia 400", note: "muted, lilac blues" },
+      { src: "/img/film/557-velvia50.webp", label: "Velvia 50", note: "slide film, deep blues" },
+    ]}
+    caption="One RAW file, six films, each at full strength. Rendered in Chili RAW's Film Labor with nothing else changed." />
+  <p>If you are not sure where to start, we compare them properly in <a href="/articles/kodak-vs-fuji-film-look/">Kodak or Fuji: choosing a film look</a>, and Portra 400 has <a href="/articles/portra-400-look/">an article of its own</a>.</p>
+
+  <h2>Step 3: print or scan</h2>
+  <p>A colour negative is not a picture yet. It becomes one in one of two ways: printed onto paper in a darkroom, or scanned by a lab. They give genuinely different results. A scan is what most people picture when they think of a film look today: soft, open shadows and pastel colour. A print on paper is denser and more contrasty, with deeper blacks.</p>
+  <FilmGrid cols={2} alt="Portra 400 scanned and printed"
+    tiles={[
+      { src: "/img/film/557-portra400.webp", label: "Portra 400, scanned", note: "the look of most film online" },
+      { src: "/img/film/557-step-print2383.webp", label: "Portra 400, printed", note: "through a print stock, denser" },
+    ]} />
+
+  <h2>Step 4: expose the film</h2>
+  <p>Film photographers rarely shoot negative film at its box speed. They overexpose it by a stop or so, because a denser negative gives cleaner shadows and softer, brighter colour. That is half of the airy, pastel look people associate with Portra.</p>
+  <p>So set the brightness with the film's own exposure, not the ordinary exposure slider. One raises the light reaching the negative and lets the film respond to it. The other just brightens the finished picture.</p>
+  <FilmGrid cols={3} alt="Portra 400 at three exposures"
+    tiles={[
+      { src: "/img/film/557-filmexpminus1.webp", label: "−1 stop", note: "thin negative, heavier" },
+      { src: "/img/film/557-portra400.webp", label: "As rated", note: "the film's box speed" },
+      { src: "/img/film/557-filmexpplus1.webp", label: "+1 stop", note: "dense negative, airy" },
+    ]}
+    caption="The film's own exposure, not a brightness slider: watch the colour change with it, not just the brightness." />
+
+  <h2>Step 5: grain and glow, last</h2>
+  <p>Grain and halation are part of the film, but they are small-scale and they depend on the light in the frame, so set them once the colour is right. Grain should be a texture you notice close up, not a layer of noise across the picture. Halation, the warm glow around bright lights, only shows where something in the frame is genuinely bright, so a daylight landscape like this one barely shows it.</p>
+  <FilmGrid cols={2} alt="A close-up of the riverbank with and without film grain"
+    tiles={[
+      { src: "/img/film/crop-557-nograin.webp", label: "No grain", note: "a crop at full size" },
+      { src: "/img/film/crop-557-grain.webp", label: "Grain in the negative", note: "35 mm, Amount 40 %" },
+    ]} />
+  <p>The format you pretend to have shot on matters here too. The same film on a smaller frame has to be enlarged more, so its grain and glow look bigger. 35 mm is a good default; medium format is cleaner. There is more on the glow in <a href="/articles/halation/">our article on halation</a>.</p>
+
+  <h2>Step 6: decide how much film</h2>
+  <p>A stock at full strength is often more film than a photograph wants. Fading the whole rendering back a little keeps the character and loses the costume. In Film Labor a newly chosen film arrives at 75 % for exactly this reason. Every comparison in this article is at 100 %, so the differences between films are easy to see; on your own photos, start lower.</p>
+  <FilmGrid cols={2} alt="Portra 400 at 75 and 100 percent"
+    tiles={[
+      { src: "/img/film/557-look75.webp", label: "75 %", note: "where a new film starts" },
+      { src: "/img/film/557-portra400.webp", label: "100 %", note: "the full rendering" },
+    ]} />
+
+  <h2>Doing it in Chili RAW</h2>
+  <p>Every step above is a card in <a href="/features/film-labor/">Film Labor</a>, in the same order: the negative with its exposure, Temp and Tint; development; halation and grain; print on one of eight papers or a lab scan; and the light the print is viewed in. Click a card to see the picture at that point. The ring-around tray under the image renders your frame either side of the current setting, which is the quickest way to judge exposure, and its Negative axis shows your photo on every stock at once.</p>
+  <p>When you have a look you like, name it and apply it to a whole selection in the grid. A look is saved per version of a photo, so you can keep a digital version and a film version side by side.</p>
+
+  <h2>Without Film Labor</h2>
+  <p>You can get part of the way with the free tools. Keep AgX tone mapping, which already rolls highlights off gently. Mute and warm the greens in the Color Mixer, add a little warmth to the highlights and a little cool to the shadows with the grading wheels, and finish with Develop's grain. If you use a film LUT, lower its Strength, and set Tone Mapping to Minimal first if the LUT emulates a print, because it already carries its own curve. It will not behave like film when you change the exposure, but it is a reasonable start. <a href="/articles/film-presets-look-wrong/">Why film presets look wrong on half your photos</a> explains where this approach runs out.</p>
+
+  <p class="art-cta">Film Labor is part of <a href="/pro/">Chili RAW Pro</a>. Culling, the catalogue, the develop pipeline, grain and your own LUTs are free. <a href="/download/">Download Chili RAW</a> and try these steps on your own RAW files.</p>
+</Article>
+
+<style>
+  .steps-svg { width: 100%; height: auto; }
+  .steps-svg .s-box { fill: oklch(0.2 0.004 80); stroke: oklch(0.32 0.004 80); }
+  .steps-svg .s-film { stroke: oklch(0.70 0.11 85); }
+  .steps-svg .s-n { fill: oklch(0.82 0.13 85); font-size: 22px; font-weight: 600; }
+  .steps-svg .s-t { fill: oklch(0.96 0.003 80); font-size: 12px; letter-spacing: 0.1em; }
+  .steps-svg .s-s { fill: oklch(0.55 0.003 80); font-size: 11px; }
+  .steps-svg .s-line { stroke: oklch(0.70 0.11 85); stroke-width: 2; }
+</style>
