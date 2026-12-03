@@ -139,7 +139,7 @@ Chili RAW installs its own updates — no downloading a disk image and dragging 
 
 ## Automation — the Shortcuts app
 
-Chili RAW's actions appear in Apple's **Shortcuts** app, so a job you do often can become a shortcut, a Finder Quick Action or a Folder Action. There are four, and they are **Pro**:
+Chili RAW's actions appear in Apple's **Shortcuts** app, so a job you do often can become a shortcut, a Finder Quick Action or a Folder Action. There are eight, and they are **Pro**:
 
 | Action | What it does |
 |---|---|
@@ -147,10 +147,14 @@ Chili RAW's actions appear in Apple's **Shortcuts** app, so a job you do often c
 | **Apply Develop Preset** | Applies one of your saved develop presets to the photos you pass in. |
 | **Set Rating** | None, or one to five stars. |
 | **Set Flag** | Pick, reject, or no flag. |
+| **Set Colour Label** | Sets a colour label on the photos you pass in. |
+| **Add Keywords** | Adds keywords, keeping the ones the photos already have. `Places > Japan > Kyoto` files one inside others, as in the keyword list. |
+| **Find Photos** | Returns the photos in a folder with at least a **Minimum Rating**, and a **Flag** and **Colour Label** you choose — optionally **Include Subfolders** — so the next action can export, copy or share just those. |
+| **Show in Chili RAW** | Opens the photo's folder in Chili RAW with the photo selected. |
 
-Ratings and flags are written exactly the way Chili RAW writes them itself — into the file or into an XMP sidecar, following **Settings ▸ Files**.
+Ratings, flags, colour labels and keywords are written exactly the way Chili RAW writes them itself — into the file or into an XMP sidecar, following **Settings ▸ Files**.
 
 Two things worth knowing:
 
 - **Pass real files.** Use **Get Contents of Folder**, or anything else that hands over files on disk. Photos that arrive as data rather than as files cannot be changed, and the action tells you so instead of failing quietly.
-- **Close the folder first.** If Chili RAW has photos from that folder open, the action stops and names the folder. The open window is holding its own copy of those edits and would write them back over whatever the shortcut had just done. Switch folders or quit Chili RAW, then run the shortcut again.
+- **Close the folder first.** If Chili RAW has photos from that folder open, every action but Find Photos and Show in Chili RAW stops and names the folder. The open window is holding its own copy of those edits and would write them back over whatever the shortcut had just done. Switch folders or quit Chili RAW, then run the shortcut again.

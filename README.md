@@ -39,7 +39,7 @@ place and people, Smart Folders, Collections, and search that finds a photo by f
 keyword, place — or by what is in the picture. The develop side is a non-destructive RAW
 pipeline with tone, curves, colour, local adjustments and masking, plus LUTs and a full
 film darkroom. Add culling, geotagging, metadata editing and export, and
-it is the toolset you would expect from Lightroom, in one window.
+it is the toolset you would expect from a professional RAW editor, in one window.
 
 It reads the folders you already have. Nothing is imported, copied or uploaded, and your
 original files are never modified.
@@ -69,15 +69,18 @@ and depth-based bokeh.
 - Compressed DNG, including the JPEG XL compression DNG 1.7 introduced.
 - Tone, curves, colour mixing, texture, clarity and a physical dehaze.
 - RAW highlight recovery drawn from the file's own headroom.
-- **Eleven kinds of mask** that add, subtract and intersect.
+- **Twelve kinds of mask** that add, subtract and intersect.
 - **Feather and Edge** on a detected mask — one softens the boundary, the other moves it in or out by an exact distance, which is what a slightly-too-wide cutout actually needs.
+- **Refine Edges** on any mask, so it snaps to the outlines in the photo, and saved mask effects you can reuse.
 - Sky, Object and Depth masks, and portrait editing by face part. *
-- Heal, Clone, and cross-frame dust detection.
+- Heal (also along a wire or a hair in one stroke), Clone, and cross-frame dust detection.
+- **Smooth skin** — paint over skin to even out its tone while keeping its pores. *
 - **Generative Remove** — paint over an object and the background is rebuilt. *
 - **AI denoise**, motion-blur rescue and AI Detail. *
 - **Bokeh** — a depth-driven optical blur with a five, six or seven-blade iris. *
-- **Lens corrections** from your camera's own tables or the bundled Lensfun database.
-- Crop, straighten, perspective, and auto level across a whole selection.
+- **Lens corrections** from your camera's own tables or the bundled Lensfun database, and chromatic aberration and colour fringes removed from the photo itself.
+- Crop, straighten, perspective, and auto level across a whole selection — and **Upright**, which stands a photo's verticals up and levels its horizontals.
+- Calibration, a Global colour-grading wheel, and white balance presets for raws.
 - Multiple **versions** per photo, batch editing with Auto Sync, and **Proof** mode.
 
 ### Film Labor *
@@ -87,11 +90,12 @@ and depth-based bokeh.
 - A ring-around that renders your own frame at seven steps either side of where you are.
 
 ### Organise
-- A searchable catalog with Smart Folders and Collections.
+- A searchable catalog with Smart Folders — by camera, lens, ISO, focal length, rating, flag or file type — and Collections.
+- **Import from a card** into date folders, with every copy checked against its original and photos already imported left out.
 - Search across filenames, IPTC and Vision keywords — or by what is in the picture. *
-- **People** — faces detected, grouped and named, entirely on your Mac. *
+- **People** — faces detected, grouped and named, entirely on your Mac.
 - Geotagging with **offline** place names: no geocoding service, no network request.
-- EXIF/IPTC editing in bulk, written to the file or an XMP sidecar.
+- EXIF/IPTC editing in bulk — location, alt text and usage terms included — written to the file or an XMP sidecar, and copied from one photo to others.
 - Vault backups to another drive.
 
 ### Pixels *
@@ -99,10 +103,11 @@ and depth-based bokeh.
 - **Enlarge** — click an object and scale it up in place.
 
 ### Export
-- JPEG (jpegli), JPEG XL, HEIC, 16-bit TIFF and layered PSD.
+- JPEG (jpegli), JPEG XL, HEIC, 16-bit TIFF and layered PSD, in sRGB, Display P3, Adobe RGB or ProPhoto RGB.
 - Resize with output sharpening applied to the pixels that actually get written.
 - AI upscaling when you are enlarging past the original. *
-- Batch renaming, metadata policy, GPS and person-info stripping.
+- Batch renaming from templates (date, camera, lens, sequence…), metadata policy, GPS and person-info stripping.
+- **Add to Apple Photos** straight from the right-click menu.
 
 ### Video
 - Clips sit in the grid with the photos, play full screen, and take a colour grade applied frame by frame on export — HEVC or H.264, in a MOV or MP4.

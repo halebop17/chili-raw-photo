@@ -17,7 +17,7 @@ Across the top sits the chain, one card per stage:
 
 **Lens → Negative → Halation → Grain → Print → Viewing**
 
-Click a card to bring its controls into the panel on the right. Each card also carries two small buttons:
+Click a card to bring its controls into the panel on the right: Negative and Print open the **Stock** tab, the other four open **Effects**. Each card also carries two small buttons:
 
 - **◉** — read the scopes at that point in the chain, so the histogram describes the negative rather than the finished print.
 - **⊘** — switch that stage off. Lens, Halation, Grain and Viewing have one; Negative and Print are the chain itself and are not optional.
@@ -41,15 +41,46 @@ Clicking a card also changes the picture on screen to *what the image looks like
 
 ## A Look
 
-Everything the panel holds — the two stocks and every slider — is one **Look**, saved **per version** of a photo ([chapter 5](/manual/develop/)) — switch version and the film on the canvas switches with it; delete a version and its Look goes too. Name it in the **LOOKS** box at the bottom of the panel and it joins the library; from there you can apply it to a whole grid selection at once.
+Everything the panel holds — the two stocks and every slider — is one **Look**, saved **per version** of a photo ([chapter 5](/manual/develop/)) — switch version and the film on the canvas switches with it; delete a version and its Look goes too. Name it on the **Looks** tab and it joins the library, ready for any other photo.
 
-**LOOK** in the footer is how much of the entire chain is in the photograph. A film you have just chosen arrives at 75 %: push the slider to 100 % for the full rendering, or down to 0 % for your untouched photograph back, exactly as if Film Labor were switched off. A black-and-white film stays black and white at every setting above 0 %. It does not start at the top because a stock at full strength is more film than most photographs want, and it is the control to reach for when you want *less* of it. It is a different thing from **Character** in the Print group.
+**LOOK** in the footer is how much of the entire chain is in the photograph. A film you have just chosen arrives at 75 %: push the slider to 100 % for the full rendering, or down to 0 % for your untouched photograph back, exactly as if Film Labor were switched off. A black-and-white film stays black and white at every setting above 0 %. It does not start at the top because a stock at full strength is more film than most photographs want, and it is the control to reach for when you want *less* of it. It is a different thing from **Character** in the Printer section of the Develop tab.
 
 **A photo carrying a Look is marked.** A good Look is supposed to read as a photograph, which means the picture itself cannot tell you film has been through it. So a small amber filmstrip appears in the top-right corner of the grid tile, beside the versions and GPS marks, and a **Film** pill sits in the bottom-right of the Develop canvas. The mark follows the Look: clear it and the mark goes.
 
-## The ring-around
+## The panel
+
+The panel on the right has four tabs:
+
+- **Stock** — the film, the format, and what it is printed on. Each film is a card showing your own photo on it. Each paper is a small print of your photo in that paper's own white, warm or cool, with a step wedge under it running from the paper's white to its black: a hard paper runs out of greys sooner than a soft one. The print films (2383, 2393, Eterna-CP) show as a projected frame. **Scan** is the last tile, for no print at all.
+- **Develop** — exposure and colour, the film's development, and the printer: print exposure, printer lights, the paper's developer and preflash.
+- **Effects** — Lens, Halation, Grain and Viewing, each with its ⊘ switch. A dot on the tab means one of them is on.
+- **Looks** — save the current Look by name, and pick one from the library.
+
+Every section folds: click its heading. A folded section still shows its value, and stays folded the next time you open Film Labor.
+
+## The scopes
+
+The column beside the photo holds four scopes: the waveform, your frame's densities, the stock's own curve, and a **vectorscope** — the colour in your frame with the brightness taken out. A cast shows as the cloud sitting off centre, saturation as how far it reaches, and the dotted line is where skin tones fall.
+
+Click **›** at the top of the column to fold it to a slim strip and give the photo its width; click the strip to bring it back.
+
+## Moving between photos
+
+**←** and **→** go to the previous and next photo, and the counter at the top right of the photo shows where you are. With several photos selected, they step through the selection only.
+
+## The ring-around and the filmstrip
 
 A darkroom judges a correction by printing its neighbours beside it. The tray below the image does the same: pick an axis and it renders your frame at a row of steps either side of where you are, with the current setting marked. The **Negative** and **Print** axes are the exception — stocks are not a continuum, so those two show every stock rather than a sweep.
+
+Switch the tray to **Filmstrip** to see the folder instead. Click a photo to go to it; **⌘-click** adds a photo to the selection and **⇧-click** a run of them.
+
+## One look on many photos
+
+Select photos in the filmstrip, or in the Grid, and click **Apply to** in the tray: the Look on screen goes onto all of them. The menu beside it reaches **every photo in the filmstrip**, or **only the photos without a look**, so the ones you have already set by hand are left alone.
+
+**Film and paper only**, in the same menu, takes the film, the paper and the effects but keeps each photo's own exposure, colour and printer lights — a balance struck for one frame rarely suits the next.
+
+**Undo** beside the button puts back what the last batch replaced, until you next change the Look.
 
 ---
 

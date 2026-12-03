@@ -19,10 +19,13 @@ The **Rebind** column marks keys you can change in **Settings → Shortcuts**. D
 | ⌘6 | Film Labor view (when enabled) | ● |
 | ⌘7 | Pixels view (when enabled) | ● |
 | ⌘O | Add Folder… | |
+| ⇧⌘I | Import Photos… | |
 | ⌘S | Save staged edits | |
 | ⌘Z | Undo — the last adjustment in Develop, the last stroke in Pixels, the last Move to Trash elsewhere | |
 | ⇧⌘Z | Redo (Develop and Pixels) | |
 | ⌘F | Search (Grid) | |
+| ⌥⇧⌘C | Copy Metadata (creator, copyright, place) | |
+| ⌥⇧⌘V | Paste Metadata onto the selection | |
 | ⌘A | Select all / deselect all shown (Grid and Develop) | ● |
 | ⌦ / ⌫ | Move selected to Trash | |
 | ⌘E | Run export favourite 1 | ● |

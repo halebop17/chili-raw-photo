@@ -11,7 +11,7 @@ When you first launch with nothing added, the work area simply reads **"Add a fo
 
 ## Adding a folder
 
-Chili RAW works on folders of photos and videos that already live on your disk — it never imports or copies them. You point it at a folder and it reads what's there.
+Chili RAW works on folders of photos and videos that already live on your disk — adding a folder copies nothing. You point it at a folder and it reads what's there. To bring photos in from a memory card first, see *Importing from a card* below.
 
 To add one, do any of the following:
 
@@ -23,6 +23,18 @@ To add one, do any of the following:
 A macOS folder chooser appears — pick a folder and click **Add**. It's added to the sidebar, expanded, selected, and its contents load in the work area. You can add as many top-level folders as you like; each becomes its own entry under **FOLDERS**.
 
 By default Chili RAW **reopens your last folder on launch**, so you can pick up where you left off. You can turn this off in **Settings → General → Startup** ("Reopen last folder on launch").
+
+## Importing from a card
+
+**File ▸ Import Photos…** (**⇧⌘I**) brings the photos and clips on a memory card — or in any folder — into your library.
+
+- **From** lists the cards that are in; **Choose…** picks any other folder, and the arrow looks for cards again. **Into** is where your library lives (your Pictures folder to start with).
+- **Folders** and **Names** are templates built from each photo's details, with the same **Insert** menu as Rename (see *Batch rename* in [chapter 2](/manual/browsing-and-culling/)). The folders start as `{year}/{year}-{month}-{day}` and the names as `{original}`, the camera's own. The **Example** line shows where the first photo will land.
+- **Files: Copy** or **Move**. Every copy is checked against its original before it counts; with Move, an original is deleted from the card only after that. A folder that holds edits made in Chili RAW can only be copied, so the edits stay with their files.
+- **Leave out photos already imported** (on by default) skips a photo whose copy is already there.
+- **Develop** applies one of your presets to every imported photo, as a starting point.
+
+Progress shows in the same window, with **Stop**; at the end it counts what was imported, what was already there and what failed. The folder the first photo went to then opens, and the destination joins the sidebar if it was not there already.
 
 ## The folder tree
 

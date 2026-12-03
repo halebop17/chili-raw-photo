@@ -52,7 +52,10 @@
               "<strong>Grain shows on the photo while you edit</strong>, as strong as the full-size exported file's grain looks at the size you are viewing.",
               "<strong>Heal along a line.</strong> With Paint along a line on, drag along a wire or a hair to remove it in one stroke.",
               "<strong>Upright.</strong> Auto, Level, Vertical and Full at the top of Transform stand a photo's lines up: its verticals upright and, with Full, its horizontals level.",
-              "<strong>Smooth skin.</strong> A new Smooth mode in Repair: paint over skin to even out its tone while keeping its pores and texture, with a Smooth and a Keep Texture slider for each painted area."
+              "<strong>Smooth skin.</strong> A new Smooth mode in Repair: paint over skin to even out its tone while keeping its pores and texture, with a Smooth and a Keep Texture slider for each painted area.",
+              "<strong>One Film Labor look on many photos.</strong> Switch the tray under the photo to Filmstrip, select photos and click Apply to; the menu beside it reaches the whole folder, or only the photos without a look.",
+              "<strong>← and → move between photos in Film Labor</strong>, and a counter on the photo shows where you are in the folder.",
+              "<strong>Film Labor has a vectorscope</strong>, under the other three scopes."
             ]
           },
           {
@@ -65,35 +68,7 @@
               "<strong>Clarity and Texture build up evenly across the slider.</strong> Low settings now do a visible amount; +100 and −100 are unchanged.",
               "<strong>Negative Whites darkens only the brightest tones</strong>, so pulling back a bright sky or a coloured light no longer dims the shadows.",
               "<strong>Dehaze stays the same when you change Exposure, Contrast or Shadows.</strong>",
-              "<strong>Sharpening in a fit-to-window preview looks like the exported file at that size</strong>, instead of coarser and softer."
-            ]
-          },
-          {
-            "name": "Fixed",
-            "items": [
-              "<strong>The Temp slider matches its Kelvin number on every raw.</strong> On some raws, warm indoor shots changed far too little when you moved it."
-            ]
-          }
-        ],
-        "latest": true
-      },
-      {
-        "title": "November 2026",
-        "version": "1.7.1",
-        "year": 2026,
-        "quarter": 4,
-        "groups": [
-          {
-            "name": "New",
-            "items": [
-              "<strong>One Film Labor look on many photos.</strong> Switch the tray under the photo to Filmstrip, select photos and click Apply to; the menu beside it reaches the whole folder, or only the photos without a look.",
-              "<strong>← and → move between photos in Film Labor</strong>, and a counter on the photo shows where you are in the folder.",
-              "<strong>Film Labor has a vectorscope</strong>, under the other three scopes."
-            ]
-          },
-          {
-            "name": "Changed",
-            "items": [
+              "<strong>Sharpening in a fit-to-window preview looks like the exported file at that size</strong>, instead of coarser and softer.",
               "<strong>Film Labor's panel is split into Stock, Develop, Effects and Looks, and every section folds.</strong> Films show as cards of your photo, and papers as small prints in their own white with a step wedge under each.",
               "<strong>The scopes in Film Labor fold away on their own</strong>, giving their width to the photo."
             ]
@@ -101,11 +76,12 @@
           {
             "name": "Fixed",
             "items": [
+              "<strong>The Temp slider matches its Kelvin number on every raw.</strong> On some raws, warm indoor shots changed far too little when you moved it.",
               "<strong>Show on iPhone works from two Macs on the same Apple Account.</strong> The iPhone shows each Mac's sets and saved Looks side by side, and a photo sent with Send to Mac arrives on one Mac only."
             ]
           }
         ],
-        "latest": false
+        "latest": true
       },
       {
         "title": "November 2026",

@@ -34,11 +34,12 @@ The tick list has four columns. Toggle any row on or off; your choices stay put 
 | Tone | Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Highlight Recovery and its Amount, the Makeup sliders and the Shadow grip sliders |
 | Presence | Vibrance, Saturation, Texture, Clarity and their Shadows / Midtones / Highlights ranges, Punch, Dehaze and its Distance, and the Black & White toggle |
 | Tone Mapping | The mode (AgX / Standard / Minimal) and every AgX shaping and primaries control |
-| Curve | The RGB and per-channel point curves, the RGB curve's Equal RGB / Luminance setting, the four region sliders and their split points |
+| Curve | The RGB and per-channel point curves, the RGB curve's Equal RGB / Luminance setting, Refine Saturation, the four region sliders and their split points |
 | Color Mixer | Hue, Saturation and Luminance for all eight colour bands, and the points added on its curves |
 | Detail | Sharpening (Amount, Radius, Detail, Masking), NR (Apple), the AI detail controls and Deband (Amount, Radius, Threshold) |
 | Vignette | Amount, Midpoint, Roundness, Feather and Highlights |
-| Color Grading | Hue, Saturation and Luminance for Shadows, Midtones and Highlights, plus Blending and Balance |
+| Calibration | Shadows Tint, and Hue and Saturation for the red, green and blue primaries |
+| Color Grading | Hue, Saturation and Luminance for Shadows, Midtones, Highlights and Global, plus Blending and Balance |
 | LUT | The chosen LUT and its Intensity |
 | Grain | Amount, Size, Variation, Softness and Mode — each photo keeps its own grain pattern |
 

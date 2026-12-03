@@ -12,7 +12,8 @@ manual covers what every control does; the chapters follow the app's own views.
 Three things are true everywhere in it:
 
 - **Your files stay put.** Chili RAW reads folders that already live on your disk —
-  it never imports, copies, or moves your photos.
+  it copies or moves photos only when you ask it to bring them in from a card
+  with **File ▸ Import Photos…**.
 - **Your pixels are never overwritten.** Develop edits, Film Labor Looks, Pixels
   layers and versions are kept in small sidecar files beside your photos, and are
   rendered into pixels only when you export.

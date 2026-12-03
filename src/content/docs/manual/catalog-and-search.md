@@ -64,9 +64,18 @@ Each rule's first menu picks its field:
 | Rule | Choices | Matches |
 |---|---|---|
 | **Keywords** | **all of** / **any of** / **none of** + comma-separated keywords | Photos whose keyword tags contain all, any, or none of the listed words (case-insensitive). |
-| **Rating** | ★ 1+ … ★ 5+ | Photos rated at least that many stars. |
+| **Rating** | **at least** / **exactly** + ★ 1 … ★ 5 | Photos rated at least, or exactly, that many stars. |
+| **Flag** | is picked / is rejected / is unflagged | Photos with that flag. |
+| **Colour Flag** | one of the colour flags | Photos carrying that colour flag. |
 | **GPS** | has GPS / no GPS | Photos that do (or don't) carry coordinates. |
 | **Text** | free text | Matches the text against title, caption or keywords. |
+| **Place** | a city, region or country | Photos whose looked-up place name contains the text. |
+| **Camera** | free text, e.g. X-T5 | Photos whose camera name contains the text. |
+| **Lens** | free text, e.g. 35mm | Photos whose lens name contains the text. |
+| **ISO**, **Focal Length**, **Aperture** | **from** … **to** … | Photos whose setting falls in the range; leave either end empty for no limit. |
+| **File Type** | RAW, JPEG, HEIC, TIFF, PNG, JPEG XL or Video | Photos (or clips) of that kind. |
+
+With Match **all**, the rules *Flag is picked*, *Focal Length from 85 to 85* and *ISO from 3200* make a folder of every picked 85 mm frame shot at ISO 3200 or above. Photos already in the catalog are read once more in the background to fill in their camera, lens and settings, so these rules can take a little while to find every older photo.
 
 Click **Save** to store it (or **Cancel** to discard). A Smart Folder with no rules deliberately matches nothing, so a brand-new empty one won't list your whole library.
 
@@ -105,6 +114,7 @@ Every one of these passes is resumable, skips work it has already done, and offe
 |---|---|
 | **⌘F** | Show / hide the Search bar (and focus it) |
 | **⌘O** | Add Folder to the sidebar |
+| **⇧⌘I** | Import Photos… from a card ([chapter 1](/manual/getting-started/)) |
 
 ## Practical tips
 

@@ -24,6 +24,7 @@ A Collection or a Smart Folder can be shown in the **Chili RAW iPhone app**, sig
 - **Kept in step** — photos added to or taken out of the set, re-edited or re-rated on the Mac follow on the iPhone. Edits, stars, picks, labels and keywords made on the iPhone come back and are written to the photo's sidecar like any other edit.
 - **Stop** — right-click the set → **Stop Showing on iPhone**. Its photos leave the iPhone and your iCloud; nothing on the Mac changes.
 - One set holds up to 10,000 photos.
+- **More than one Mac** — every Mac signed in to the same Apple Account can show its own sets. The iPhone shows them all, and what you change there goes back to the Mac the photo came from. A photo sent with **Send to Mac** arrives on one of them, the first that is open.
 
 **Settings ▸ Files** has two related sections:
 

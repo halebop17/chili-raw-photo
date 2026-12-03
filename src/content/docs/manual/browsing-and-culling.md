@@ -89,7 +89,7 @@ The toolbar above the grid is split by what each button *does*, and that split i
 
 Right-clicking a tile acts on the whole selection when you right-click inside it, and on just that photo when you don't:
 
-- **Rename…**, **Show in Finder**, **Move to Trash**
+- **Rename…**, **Show in Finder**, **Add to Apple Photos**, **Move to Trash**
 - **Rating ▸**, **Flag ▸** (Pick / Reject / Unflag) and **Color Flag ▸**
 - **Add to Collection ▸** / **Remove from Collection**
 - **Process ▸** — the steps and saved chains of the Process pill ([chapter 5](/manual/develop/))
@@ -99,7 +99,9 @@ Right-clicking a tile acts on the whole selection when you right-click inside it
 - **Set as Stack Pick** and **Survey Stack (n frames)** on a stacked tile
 - **Merge to HDR** on a selection of two or more frames, or **Merge Stack to HDR (n frames)** on a bracket that's already stacked — and under it **HDR Merge Preview…** *(Pro)*
 
-**Merge to HDR** aligns the selected frames, weights each pixel by how well that frame exposed it, and writes a new **linear DNG** (TIFF where it can't) next to the originals — then opens it in Develop as its own photo, carrying the reference frame's capture date. Moving subjects are held to the reference frame rather than blended, so a person who walked through the bracket comes out sharp instead of transparent. The merged file has all the headroom of the bracket, so it wants developing from scratch: it is a *negative*, not a finished picture.
+**Add to Apple Photos** — also in the **File** menu, for the selection in the Grid or Develop — exports the photos at full size, with your edits and all their metadata, and hands them to Photos, which imports each as a photo of its own. It runs in the **Jobs** panel like any export, and the files are kept in **Pictures ▸ Chili RAW ▸ Added to Photos**.
+
+**Merge to HDR** aligns the selected frames, weights each pixel by how well that frame exposed it, and writes a new **linear DNG** (TIFF where it can't) next to the originals — then opens it in Develop as its own photo, carrying the reference frame's capture date. Moving subjects are held to the reference frame rather than blended, so a person who walked through the bracket comes out sharp instead of transparent. A handheld bracket lines up even when the camera turned a little between frames, so the corners show no double image. The merged file has all the headroom of the bracket, so it wants developing from scratch: it is a *negative*, not a finished picture.
 
 **HDR Merge Preview…** *(Pro)* shows the merge before anything is written, the way the file will look when it opens in Develop, and lets you decide how it is made:
 
@@ -128,8 +130,9 @@ Select the images (or focus one) and click **Rename…** in the toolbar, or righ
   - *Custom Name - Sequence* — your text plus a 4-digit number (e.g. `trip-0001`).
   - *Custom Name* — your text only (available when renaming a single file).
   - *Custom Name - Original Filename* — your text plus the existing name (e.g. `trip-IMG_1234`).
-- **Custom Text** — the name stem to use (required).
-- **Start Number** — the first sequence number (Sequence preset only).
+  - *Template* — a name built from each photo's own details, such as `{date}_{camera}_{n}`.
+- **Custom Text** — the name stem to use (required). With *Template* it is the **Template** field, and **Insert** beside it adds a token: `{original}` (the existing name), `{date}` (2026-11-30), `{time}` (143005), `{year}`, `{month}`, `{day}`, `{camera}`, `{lens}`, `{iso}` (ISO400), `{focal}` (35mm), `{aperture}` (f2.8), `{rating}` and `{n}`, a sequence number of four digits — `{n:3}` gives three. A photo with nothing recorded for a token (no lens, say) leaves it out, together with the separator typed before it.
+- **Start Number** — the first sequence number (Sequence preset, or a template with `{n}`).
 
 An **Example** line previews the first name live. Click **OK** to rename on disk; each file keeps its own extension, and your ratings, flags, and staged edits carry over.
 

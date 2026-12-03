@@ -51,6 +51,9 @@ Below EXIF you'll find:
 | **Creator** | Author of the photo |
 | **Copyright** | Rights / copyright notice |
 | **Source** | Where the image came from |
+| **Location** — **Sublocation**, **City**, **State**, **Country** | The place the photo shows, in words. The coordinates are the GPS section's. |
+| **Alt Text** | What a screen reader says for the photo. Multi-line |
+| **Usage Terms** | The terms the photo may be used under. Multi-line |
 
 To edit a text field, click it and type. Your entry is **staged** (not yet written) when you press **Return** or click away from the field. A staged field is outlined in amber, and the photo's filename in the file list turns amber too — your cue that there are unsaved changes.
 
@@ -71,6 +74,8 @@ Select multiple photos and every field pools their values:
 - Where they differ, the field shows **`<multiple values>`** in italic.
 
 Type into a field and your entry is staged for **all** selected photos at once — a fast way to stamp the same copyright or add a keyword across a shoot. A keyword added while the photos' keywords differ joins each photo's own list. Leaving a field on `<multiple values>` keeps each photo's own value untouched. Clearing a field (emptying it) stages a "remove this tag" on save.
+
+**Copy Metadata and Paste Metadata.** To carry a photo's details to others, choose **Edit ▸ Copy Metadata** (**⌥⇧⌘C**) on it, select the others and choose **Edit ▸ Paste Metadata** (**⌥⇧⌘V**). It carries what a shoot shares — **Creator**, **Copyright**, **Source**, **Usage Terms** and the four **Location** fields — and never a photo's own title, caption, alt text or keywords. Empty fields are not copied, so pasting changes only the fields the copied photo had filled in, and the pasted values are staged like any other edit here.
 
 ## AI keyword suggestions
 
