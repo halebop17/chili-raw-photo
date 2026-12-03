@@ -1,0 +1,242 @@
+---
+import Site from "../layouts/Site.astro";
+
+// The iPhone app's own page. No prices: the App Store shows its own.
+const APP_STORE = "https://apps.apple.com/app/chili-raw/id6832259875";
+
+// The App Store frames, 900 × 1955.
+const shot = (name: string) => `/img/iphone/iphone-${name}.webp`;
+
+const freeTools = [
+  ["rate", "Stars, picks and labels",
+   "Five stars, a pick or a reject, and a colour label, all in one card under the photo. A swipe moves on to the next photo."],
+  ["light", "Exposure and tone",
+   "Exposure, Contrast, Highlights, Shadows, Whites and Blacks, with a live histogram in the corner of the photo."],
+  ["colour", "White balance and colour",
+   "Temperature and Tint, with As shot one tap away to go back to the camera's own. Then Vibrance and Saturation."],
+  ["structure", "Clarity, texture and haze",
+   "Clarity for midtone contrast, Texture for fine detail, and Dehaze to cut through mist or bring it back."],
+  ["grade", "Three colour wheels",
+   "One wheel each for shadows, midtones and highlights, the same wheels as the Mac's, with Blending and Balance."],
+  ["crop", "Crop and straighten",
+   "Free, the original shape, 1:1, 4:5, 3:2 or 16:9, and a Straighten slider for a horizon that leans."],
+  ["frame", "Frames and a date stamp",
+   "A border in white, grey or black, as an even edge or filled out to 1:1, 4:5 or 9:16, with a film camera's date stamp if you like."],
+  ["share", "Share the finished photo",
+   "Share sends the photo out with your edit and its frame, to a message, another app or your Photos library."],
+  ["small things", "Made for one hand",
+   "Hold the photo to see it without your changes, double-tap a slider to reset it, and undo or redo any change."],
+];
+
+const proParts = [
+  ["film", "Film Labor on the phone",
+   "Choose a film, then a paper to print it on, then the finish: grain, halation and bloom. Colour, black-and-white and slide films, on the iPhone's own photos as well as your Mac's."],
+  ["looks", "Your own Looks",
+   "The Looks you build in Film Labor on your Mac wait in a Looks tab, ready to apply in one tap, with a Strength slider."],
+  ["your mac's library", "Your Mac, on this iPhone",
+   "On the Mac, choose Show on iPhone for a Collection or a Smart Folder. Its photos come to the phone as smart previews, small files you can edit with the Mac switched off and the phone offline."],
+  ["both ways", "Changes go back on their own",
+   "Stars, picks, labels, keywords and edits made on the phone reach your Mac library, and changes made on the Mac reach the phone. Your originals stay where they are on the Mac."],
+  ["versions", "Versions",
+   "If a photo has more than one Version on the Mac, say a colour edit and a black-and-white one, switch between them on the phone and keep editing either."],
+  ["send to mac", "Send to Mac",
+   "Pick photos from the iPhone and send them to Chili RAW on your Mac as full originals, RAW files included, with their stars, picks and labels. They land in a From iPhone folder."],
+];
+
+// [feature, free, pro]
+const rows = [
+  ["Edit the iPhone's own photos, RAW included", true, true],
+  ["Rate, pick, reject and colour labels", true, true],
+  ["Light, Colour, Structure and Grade", true, true],
+  ["Crop, Frame and the date stamp", true, true],
+  ["Film: films, papers, grain, halation and bloom", false, true],
+  ["The Looks you saved on your Mac", false, true],
+  ["Your Mac's Collections and Smart Folders, edited on the phone", false, true],
+  ["Stars, keywords and edits synced with your Mac", false, true],
+  ["Versions from the Mac", false, true],
+  ["Send to Mac", false, true],
+];
+
+const privacy = [
+  ["no account", "Nothing to sign up for",
+   "Open the app and start editing. There is no Chili RAW account, on the phone or on the Mac."],
+  ["no ads, no tracking", "Nobody watching",
+   "The app shows no ads, does not track you and collects no data about you."],
+  ["your devices, your icloud", "Your photos stay yours",
+   "Photos stay on your iPhone and your Mac. When they sync, they travel through your own iCloud."],
+];
+
+const title = "Chili RAW for iPhone: a RAW photo editor with a film lab";
+const description = "Chili RAW for iPhone edits RAW photos on the same engine as the Mac. Free on the App Store; Pro adds film looks and two-way sync with your Mac.";
+---
+<Site title={title} name="Chili RAW for iPhone" description={description}
+      image="/og/chiliraw-iphone.jpg"
+      imageAlt="Three screens of Chili RAW for iPhone: developing a photo, the film lab, and the Mac's library on the phone">
+  <div class="wrap ip-hero" style="padding-top: clamp(40px, 6vw, 64px);">
+    <div class="ip-hero-text">
+      <div class="eyebrow">chili raw for iphone</div>
+      <h1 class="h-hero" style="margin-top: 16px;">Chili RAW for iPhone</h1>
+      <div class="h-sub" style="font-weight: 500; color: var(--dim); margin-top: 14px; max-width: 24ch;">
+        A RAW photo editor and a film lab, in your pocket.
+      </div>
+      <p class="lead" style="margin-top: 20px; max-width: 60ch;">
+        Chili RAW for iPhone edits the photos on your phone with the same engine as Chili RAW for Mac,
+        so a photo looks the same on both. It is free to download. Pro adds Film Labor and your Mac's
+        library, synced both ways.
+      </p>
+      <div class="btn-row" style="margin-top: 28px;">
+        <a class="btn btn-primary" href={APP_STORE}>
+          <svg width="15" height="18" viewBox="0 0 17 20" aria-hidden="true" style="display: block;">
+            <path fill="#FFFFFF" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2.1-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5z"/>
+          </svg>
+          Download on the App Store
+        </a>
+        <a class="btn" href="/download/">Chili RAW for Mac</a>
+      </div>
+      <div style="font-family: var(--mono); font-size: 11px; color: var(--faint); letter-spacing: 0.05em; margin-top: 16px;">
+        free download · iphone · ios 26 or later
+      </div>
+    </div>
+    <div class="ip-hero-shots">
+      <img src={shot("05-develop")} width="900" height="1955" fetchpriority="high" decoding="async"
+           alt="Chili RAW on an iPhone, developing a city skyline at dusk with the Light sliders and a histogram" />
+      <img src={shot("01-film-lab")} width="900" height="1955" decoding="async"
+           alt="The Film tool on an iPhone, comparing a hillside as shot with the same photo developed on a colour negative film" />
+    </div>
+  </div>
+
+  <div class="wrap section-lg">
+    <div class="eyebrow">free</div>
+    <h2 class="h-sec" style="margin-top: 12px;">Edit the photos on your iPhone</h2>
+    <p class="lead" style="margin-top: 14px; max-width: 66ch;">
+      The free app works on the photos already on your phone, RAW files from the camera or ProRAW
+      included. No Mac needed. Open one, and the tools sit in a bar under it, one open at a time.
+    </p>
+    <div class="grid grid-3" style="margin-top: 30px;">
+      {freeTools.map(([e, h, p]) => (
+        <div class="card"><div class="eyebrow">{e}</div><h3>{h}</h3><p>{p}</p></div>
+      ))}
+    </div>
+    <div class="ip-shots ip-shots-2" style="margin-top: 40px;">
+      <img src={shot("06-grade")} width="900" height="1955" loading="lazy" decoding="async"
+           alt="The Grade tool on an iPhone, with the highlights colour wheel under a neon-lit restaurant at night" />
+      <img src={shot("07-frames")} width="900" height="1955" loading="lazy" decoding="async"
+           alt="The Frame tool on an iPhone: a temple photo on a white 4:5 border with an orange date stamp" />
+    </div>
+  </div>
+
+  <div class="band" style="margin-top: clamp(56px, 8vw, 100px); padding-block: 56px;">
+    <div class="wrap">
+      <div class="eyebrow">one engine</div>
+      <h2 class="h-sub" style="margin-top: 12px;">The same photo on the phone and on the Mac</h2>
+      <p class="lead" style="margin-top: 14px; max-width: 68ch;">
+        The iPhone app renders with the same engine as <a href="/features/develop/">Chili RAW for Mac</a>.
+        The colour you choose on the train is the colour you get when you export at your desk, and a
+        film you pick on the phone develops the way it does in <a href="/features/film-labor/">Film Labor</a> on the Mac.
+      </p>
+    </div>
+  </div>
+
+  <div class="wrap section-lg">
+    <div class="eyebrow" style="color: var(--violet);">chili raw pro on the iphone</div>
+    <h2 class="h-sec" style="margin-top: 12px;">Pro: the film lab and your Mac's library</h2>
+    <p class="lead" style="margin-top: 14px; max-width: 66ch;">
+      One in-app purchase, with no subscription. Nothing renews and nothing expires. It unlocks on
+      every iPhone signed in to your Apple Account.
+    </p>
+    <div class="grid grid-2" style="margin-top: 30px;">
+      {proParts.map(([e, h, p]) => (
+        <div class="card"><div class="eyebrow" style="color: var(--violet);">{e}</div><h3>{h}</h3><p>{p}</p></div>
+      ))}
+    </div>
+    <div class="ip-shots" style="margin-top: 40px;">
+      <img src={shot("02-your-own-looks")} width="900" height="1955" loading="lazy" decoding="async"
+           alt="The Looks tab on an iPhone, with Looks saved in Film Labor on the Mac applied to a dusk skyline" />
+      <img src={shot("04-your-library")} width="900" height="1955" loading="lazy" decoding="async"
+           alt="The Library on an iPhone, showing Collections and Smart Folders from the Mac above the phone's own photos" />
+      <img src={shot("03-cull")} width="900" height="1955" loading="lazy" decoding="async"
+           alt="Culling on an iPhone: a photo marked as a pick, with stars, a colour label and keywords below it" />
+    </div>
+  </div>
+
+  <div class="wrap section-lg">
+    <h2 class="h-sec">What's free and what's Pro</h2>
+    <div class="cmp-scroll" style="margin-top: 30px;">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col">On the iPhone</th>
+            <th scope="col">Free</th>
+            <th scope="col" class="pro">Pro<span>in-app purchase</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(([feature, free, pro]) => (
+            <tr>
+              <td>{feature}</td>
+              <td class="mark">{free ? "✓" : "—"}</td>
+              <td class="mark pro">{pro ? "✓" : "—"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top: 18px; font-size: 14px; color: var(--faint); max-width: 70ch;">
+      Pro on the iPhone and <a href="/pro/">Pro on the Mac</a> are bought separately. The Mac app is free
+      to use without either, and Show on iPhone works with the free Mac app.
+    </p>
+  </div>
+
+  <div class="wrap section-lg">
+    <div class="eyebrow">privacy</div>
+    <h2 class="h-sec" style="margin-top: 12px;">Your photos, on your devices</h2>
+    <div class="grid grid-3" style="margin-top: 30px;">
+      {privacy.map(([e, h, p]) => (
+        <div class="card"><div class="eyebrow">{e}</div><h3>{h}</h3><p>{p}</p></div>
+      ))}
+    </div>
+  </div>
+
+  <div class="band" style="margin-top: clamp(56px, 8vw, 100px); padding-block: 60px;">
+    <div class="wrap">
+      <h2 class="h-sub">Get Chili RAW for iPhone</h2>
+      <p class="lead" style="margin-top: 14px; max-width: 66ch;">
+        Needs an iPhone with iOS 26 or later. To bring your Mac's photos to the phone, or send the
+        phone's photos to the Mac, you also need <a href="/download/">Chili RAW for Mac</a> and iCloud,
+        signed in to the same Apple Account on both.
+      </p>
+      <div class="btn-row" style="margin-top: 26px;">
+        <a class="btn btn-primary" href={APP_STORE}>Download on the App Store</a>
+        <a class="btn" href="/download/">Download for Mac</a>
+      </div>
+    </div>
+  </div>
+</Site>
+
+<style>
+  .ip-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .ip-hero-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .ip-hero-shots img:nth-child(2) { transform: translateY(36px); }
+  .ip-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; max-width: 980px; }
+  .ip-shots-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 650px; }
+  .ip-hero img, .ip-shots img { display: block; width: 100%; border-radius: 14px; }
+  @media (max-width: 900px) {
+    .ip-hero { grid-template-columns: minmax(0, 1fr); }
+    .ip-hero-shots { max-width: 520px; }
+  }
+  @media (max-width: 560px) {
+    .ip-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .ip-shots img:nth-child(3):last-child { grid-column: 1 / -1; width: calc(50% - 7px); justify-self: center; }
+  }
+
+  .cmp-scroll { overflow-x: auto; border: 1px solid var(--border-soft); border-radius: 10px; }
+  .cmp { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
+  .cmp th, .cmp td { text-align: left; padding: 13px 18px; border-bottom: 1px solid var(--border-soft); }
+  .cmp thead th { background: var(--surface); font-size: 15px; font-weight: 600; white-space: nowrap; }
+  .cmp thead th span { display: block; font-family: var(--mono); font-size: 10px;
+                       letter-spacing: 0.1em; text-transform: uppercase; color: var(--faint); font-weight: 400; margin-top: 3px; }
+  .cmp thead th.pro { color: var(--accent); }
+  .cmp td { color: var(--dim); line-height: 1.5; }
+  .cmp .mark { text-align: center; width: 110px; color: var(--mute); font-size: 15px; }
+  .cmp .mark.pro { color: var(--accent); }
+</style>

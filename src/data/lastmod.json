@@ -1,15 +1,23 @@
 {
  "/": {
-  "date": "2026-11-20",
-  "hash": "654f40e9e87d83fa"
+  "date": "2026-12-03",
+  "hash": "f9c935f10dad8f53"
  },
  "/ai/": {
   "date": "2026-11-14",
   "hash": "bc5cffa3b288d531"
  },
  "/articles/": {
-  "date": "2026-11-20",
-  "hash": "345a5a9e72f0248b"
+  "date": "2026-12-03",
+  "hash": "fcce7f5da5481a27"
+ },
+ "/articles/chili-raw-1-8/": {
+  "date": "2026-12-03",
+  "hash": "d01d6c8450b06b81"
+ },
+ "/articles/chili-raw-for-iphone/": {
+  "date": "2026-12-03",
+  "hash": "83c30e7e17fed8c8"
  },
  "/articles/cinematic-night-photo-edit/": {
   "date": "2026-11-20",
@@ -20,8 +28,8 @@
   "hash": "d3d4dcb02df88193"
  },
  "/articles/cull-photos-faster/": {
-  "date": "2026-11-20",
-  "hash": "ebc54274dd45ec4f"
+  "date": "2026-12-03",
+  "hash": "8105e46d69f8c54b"
  },
  "/articles/film-emulation-vs-luts/": {
   "date": "2026-11-20",
@@ -32,8 +40,8 @@
   "hash": "24661128d0b5af0e"
  },
  "/articles/geotag-photos-mac/": {
-  "date": "2026-11-20",
-  "hash": "b965d8b8c86cf345"
+  "date": "2026-12-03",
+  "hash": "245659b31cb2e694"
  },
  "/articles/halation/": {
   "date": "2026-11-20",
@@ -48,24 +56,24 @@
   "hash": "5a2c085ba4d37004"
  },
  "/articles/lightroom-alternatives-mac/": {
-  "date": "2026-11-20",
-  "hash": "99ba9a6a3fbdc16e"
+  "date": "2026-12-03",
+  "hash": "7bb36d8983d6786d"
  },
  "/articles/portra-400-look/": {
   "date": "2026-11-20",
   "hash": "4230a93469bdcc42"
  },
  "/articles/raw-vs-jpeg/": {
-  "date": "2026-11-20",
-  "hash": "18fa6a42b449b3ad"
+  "date": "2026-12-03",
+  "hash": "e36148c99de3a69d"
  },
  "/articles/recover-blown-highlights/": {
-  "date": "2026-11-20",
-  "hash": "b4e18dcb3c8cc8ad"
+  "date": "2026-12-03",
+  "hash": "4c2b8918c628a3b1"
  },
  "/articles/remove-sensor-dust/": {
-  "date": "2026-11-20",
-  "hash": "90783e8da47a0e7b"
+  "date": "2026-12-03",
+  "hash": "711f63064fb74711"
  },
  "/articles/spektrafilm-mac/": {
   "date": "2026-11-20",
@@ -80,44 +88,44 @@
   "hash": "cf5d63a8c60bed5c"
  },
  "/articles/xmp-sidecar-files/": {
-  "date": "2026-11-20",
-  "hash": "a9cb90cb35f95e6f"
+  "date": "2026-12-03",
+  "hash": "ebc620a1c26ac4cb"
  },
  "/changelog/": {
-  "date": "2026-11-20",
-  "hash": "61b850dc6a27be13"
+  "date": "2026-12-03",
+  "hash": "60ed401855e9caee"
  },
  "/changelog/2026-q1/": {
-  "date": "2026-11-20",
-  "hash": "d0d40e60df01af68"
+  "date": "2026-12-03",
+  "hash": "fea0e74d1496daa1"
  },
  "/changelog/2026-q2/": {
-  "date": "2026-11-20",
-  "hash": "2cc4bf3c103d5e90"
+  "date": "2026-12-03",
+  "hash": "8d355de1005779e7"
  },
  "/changelog/2026-q3/": {
-  "date": "2026-11-20",
-  "hash": "19543b94bafa6bfd"
+  "date": "2026-12-03",
+  "hash": "d802268663891908"
  },
  "/changelog/2026-q4/": {
-  "date": "2026-11-20",
-  "hash": "868a4d21e4a9a216"
+  "date": "2026-12-03",
+  "hash": "b0b9b552a1f04aea"
  },
  "/contact/": {
   "date": "2026-11-12",
   "hash": "94c5dd9c20b94dda"
  },
  "/download/": {
-  "date": "2026-11-20",
-  "hash": "44ef667acb56e206"
+  "date": "2026-12-03",
+  "hash": "eb6d7bb12084b3a4"
  },
  "/features/": {
   "date": "2026-11-14",
   "hash": "d2c9c1412e37dacf"
  },
  "/features/ai-masking/": {
-  "date": "2026-11-14",
-  "hash": "690f42524754157f"
+  "date": "2026-12-03",
+  "hash": "169b1780b1227a27"
  },
  "/features/auto/": {
   "date": "2026-11-14",
@@ -128,8 +136,8 @@
   "hash": "fb29f340f98dc2a4"
  },
  "/features/catalog/": {
-  "date": "2026-11-14",
-  "hash": "fd4fca37b5a01e82"
+  "date": "2026-12-03",
+  "hash": "9df480561bf8ee52"
  },
  "/features/culling/": {
   "date": "2026-11-14",
@@ -144,16 +152,16 @@
   "hash": "976956a507915845"
  },
  "/features/develop/": {
-  "date": "2026-11-14",
-  "hash": "2ec9434ed2e6f05a"
+  "date": "2026-12-03",
+  "hash": "02cf6b64b37ba637"
  },
  "/features/exif-iptc/": {
-  "date": "2026-11-14",
-  "hash": "1054cecb986ae436"
+  "date": "2026-12-03",
+  "hash": "c23a10b8025b8c44"
  },
  "/features/export/": {
-  "date": "2026-11-14",
-  "hash": "b7cbacb6d6ac79d5"
+  "date": "2026-12-03",
+  "hash": "8af6a8f0a27f7f16"
  },
  "/features/film-labor/": {
   "date": "2026-11-14",
@@ -176,8 +184,8 @@
   "hash": "36694776c886fecd"
  },
  "/features/lens-corrections/": {
-  "date": "2026-11-14",
-  "hash": "e6e201361739eff1"
+  "date": "2026-12-03",
+  "hash": "e7beac020e438984"
  },
  "/features/loupe/": {
   "date": "2026-11-14",
@@ -188,8 +196,8 @@
   "hash": "b2d9a0944fa4c883"
  },
  "/features/masking/": {
-  "date": "2026-11-14",
-  "hash": "597d1fe689ed35fd"
+  "date": "2026-12-03",
+  "hash": "bfc49d465a8b0239"
  },
  "/features/match-colours/": {
   "date": "2026-11-14",
@@ -204,16 +212,16 @@
   "hash": "cb438322d1360d02"
  },
  "/features/portrait/": {
-  "date": "2026-11-14",
-  "hash": "a270636dc81b3c40"
+  "date": "2026-12-03",
+  "hash": "3aaab88d9207cf1e"
  },
  "/features/repair/": {
-  "date": "2026-11-14",
-  "hash": "1718c7ae0550e80c"
+  "date": "2026-12-03",
+  "hash": "10e62509b6d26f40"
  },
  "/features/search/": {
-  "date": "2026-11-14",
-  "hash": "48f398d22fd9dd80"
+  "date": "2026-12-03",
+  "hash": "6afbbb4f2081ea4f"
  },
  "/features/stacks/": {
   "date": "2026-11-14",
@@ -227,49 +235,53 @@
   "date": "2026-11-14",
   "hash": "605e728f8105d3d2"
  },
+ "/iphone/": {
+  "date": "2026-12-03",
+  "hash": "f55db8f947393c73"
+ },
  "/manual/": {
-  "date": "2026-10-08",
-  "hash": "21c839bec39b3ba5"
+  "date": "2026-12-03",
+  "hash": "65203ecd5e13dbfb"
  },
  "/manual/browsing-and-culling/": {
-  "date": "2026-11-15",
-  "hash": "195dc342fe3462ba"
+  "date": "2026-12-03",
+  "hash": "5c40152644e5c954"
  },
  "/manual/catalog-and-search/": {
-  "date": "2026-10-08",
-  "hash": "f0d9dba13bc197f2"
+  "date": "2026-12-03",
+  "hash": "254753aff7b3b86f"
  },
  "/manual/collections-and-backups/": {
-  "date": "2026-11-15",
-  "hash": "f1bac074ec5bb4b7"
+  "date": "2026-12-03",
+  "hash": "17786c9a04ab3c1a"
  },
  "/manual/develop/": {
-  "date": "2026-11-15",
-  "hash": "70e935c90f2075af"
+  "date": "2026-12-03",
+  "hash": "4c4668389fbedf7b"
  },
  "/manual/exif-and-iptc/": {
-  "date": "2026-10-08",
-  "hash": "b9c7ef46d85d0e6b"
+  "date": "2026-12-03",
+  "hash": "92f9e9fb0393ea1f"
  },
  "/manual/film-labor/": {
-  "date": "2026-11-12",
-  "hash": "83804742cab6570d"
+  "date": "2026-12-03",
+  "hash": "17c4c2a07728cd3d"
  },
  "/manual/geo-tag/": {
   "date": "2026-10-08",
   "hash": "fc81f79b526a1ada"
  },
  "/manual/getting-started/": {
-  "date": "2026-10-08",
-  "hash": "40ddebd48834a5d8"
+  "date": "2026-12-03",
+  "hash": "1c74c99f2730f19d"
  },
  "/manual/keyboard-shortcuts/": {
-  "date": "2026-11-15",
-  "hash": "61682924815c7bc4"
+  "date": "2026-12-03",
+  "hash": "4b08057814ed9f7d"
  },
  "/manual/lift-and-stamp/": {
-  "date": "2026-10-08",
-  "hash": "74f51e8d30f14a92"
+  "date": "2026-12-03",
+  "hash": "1ba77848a429d774"
  },
  "/manual/loupe-and-viewer/": {
   "date": "2026-10-08",
@@ -284,16 +296,16 @@
   "hash": "39ae724cabea6f49"
  },
  "/manual/settings/": {
-  "date": "2026-11-15",
-  "hash": "f9035d919fbe81cf"
+  "date": "2026-12-03",
+  "hash": "06c54bba4e105465"
  },
  "/manual/stacks/": {
   "date": "2026-10-08",
   "hash": "afa6d23abfad7fe1"
  },
  "/pro/": {
-  "date": "2026-11-14",
-  "hash": "1e7762e26e3a3607"
+  "date": "2026-12-03",
+  "hash": "282d0c17b88a121a"
  },
  "/tools/": {
   "date": "2026-10-08",
