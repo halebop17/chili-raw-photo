@@ -1,0 +1,74 @@
+---
+// Screens of the iPhone app rising out of a panel, in the site's own colours.
+// Each image is the bare app screen, 720 × 1352, cut off at the bottom.
+interface Screen { src: string; alt: string; label?: string; note?: string }
+interface Props { screens: Screen[]; stagger?: boolean; lazy?: boolean }
+const { screens, stagger = false, lazy = true } = Astro.props;
+const intro = Astro.slots.has("default");
+---
+<figure class:list={["ps", { "ps-stagger": stagger, "ps-intro": intro }]} style={`--n: ${screens.length};`}>
+  {intro && <div class="ps-text"><slot /></div>}
+  <div class="ps-row">
+    {screens.map((s) => (
+      <div class="ps-item">
+        {s.label && (
+          <figcaption class="ps-cap">
+            <div class="eyebrow">{s.label}</div>
+            {s.note && <div class="ps-note">{s.note}</div>}
+          </figcaption>
+        )}
+        <div class="ps-screen">
+          <img src={s.src} alt={s.alt} width="720" height="1352"
+               loading={lazy ? "lazy" : undefined} decoding="async" />
+        </div>
+      </div>
+    ))}
+  </div>
+</figure>
+
+<style>
+  .ps {
+    margin: 0; overflow: hidden;
+    display: grid; gap: clamp(24px, 4vw, 56px); align-items: end;
+    padding: clamp(26px, 3.5vw, 44px) clamp(20px, 3.5vw, 44px) 0;
+    background: radial-gradient(ellipse 70% 60% at 50% 100%, oklch(0.82 0.13 85 / 0.07), transparent 70%), var(--surface);
+    border: 1px solid var(--border-soft); border-radius: 16px;
+  }
+  .ps-intro { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr); }
+  .ps-text { align-self: center; padding-bottom: clamp(26px, 3.5vw, 44px); }
+  .ps-row {
+    display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    gap: clamp(14px, 2.4vw, 32px); align-items: end;
+    width: 100%; max-width: calc(var(--n) * 290px + (var(--n) - 1) * 32px); margin-inline: auto;
+  }
+  .ps-cap { margin-bottom: 16px; }
+  .ps-note { font-size: 13.5px; line-height: 1.45; color: var(--dim); margin-top: 6px; }
+  .ps-screen {
+    padding: 7px 7px 0; background: oklch(0.11 0.003 80);
+    border: 1px solid var(--border); border-bottom: 0; border-radius: 34px 34px 0 0;
+    box-shadow: 0 -20px 60px -30px oklch(0 0 0 / 0.7);
+  }
+  .ps-screen img {
+    display: block; width: 100%; aspect-ratio: 720 / 1180;
+    object-fit: cover; object-position: top; border-radius: 27px 27px 0 0;
+  }
+  /* Every other screen stands lower, so a row reads as phones held up, not a grid. */
+  .ps-stagger .ps-item:nth-child(even) .ps-screen img { aspect-ratio: 720 / 1030; }
+
+  @media (max-width: 900px) {
+    .ps-intro { grid-template-columns: minmax(0, 1fr); }
+    .ps-text { padding-bottom: 0; }
+  }
+  /* On a phone, a row of screens scrolls sideways rather than shrinking to stamps. */
+  @media (max-width: 640px) {
+    .ps { padding-inline: 0; }
+    .ps-text { padding-inline: 22px; }
+    .ps-row {
+      display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+      padding-inline: 22px; scroll-padding-inline: 22px; scrollbar-width: none;
+    }
+    .ps-row::-webkit-scrollbar { display: none; }
+    .ps-item { flex: 0 0 min(64vw, 260px); scroll-snap-align: start; }
+    .ps-item:only-child { margin-inline: auto; }
+  }
+</style>

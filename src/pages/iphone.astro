@@ -1,11 +1,12 @@
 ---
 import Site from "../layouts/Site.astro";
+import PhoneScreens from "../components/PhoneScreens.astro";
 
 // The iPhone app's own page. No prices: the App Store shows its own.
 const APP_STORE = "https://apps.apple.com/app/chili-raw/id6832259875";
 
-// The App Store frames, 900 × 1955.
-const shot = (name: string) => `/img/iphone/iphone-${name}.webp`;
+// The bare app screens, 720 × 1352.
+const shot = (name: string) => `/img/iphone/screen-${name}.webp`;
 
 const freeTools = [
   ["rate", "Stars, picks and labels",
@@ -97,12 +98,10 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
         free download · iphone · ios 26 or later
       </div>
     </div>
-    <div class="ip-hero-shots">
-      <img src={shot("05-develop")} width="900" height="1955" fetchpriority="high" decoding="async"
-           alt="Chili RAW on an iPhone, developing a city skyline at dusk with the Light sliders and a histogram" />
-      <img src={shot("01-film-lab")} width="900" height="1955" decoding="async"
-           alt="The Film tool on an iPhone, comparing a hillside as shot with the same photo developed on a colour negative film" />
-    </div>
+    <PhoneScreens stagger lazy={false} screens={[
+      { src: shot("05-develop"), alt: "Chili RAW on an iPhone, developing a city skyline at dusk with the Light sliders and a histogram" },
+      { src: shot("01-film-lab"), alt: "The Film tool on an iPhone, comparing a hillside as shot with the same photo developed on a colour negative film" },
+    ]} />
   </div>
 
   <div class="wrap section-lg">
@@ -117,11 +116,22 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
         <div class="card"><div class="eyebrow">{e}</div><h3>{h}</h3><p>{p}</p></div>
       ))}
     </div>
+    <div style="margin-top: 24px;">
+      <PhoneScreens screens={[
+        { src: shot("06-grade"), label: "grade", note: "A wheel for shadows, midtones and highlights",
+          alt: "The Grade tool on an iPhone, with the highlights colour wheel under a neon-lit restaurant at night" },
+        { src: shot("07-frames"), label: "frame", note: "A white 4:5 border and a date stamp",
+          alt: "The Frame tool on an iPhone: a temple photo on a white 4:5 border with an orange date stamp" },
+      ]}>
+        <div class="eyebrow">under the photo</div>
+        <h3 class="ip-ps-h">One tool at a time</h3>
+        <p class="ip-ps-p">The tools sit in a bar under the photo. Tap one and its controls open beneath it, with the photo still in view above.</p>
+      </PhoneScreens>
+    </div>
   </div>
 
   <div class="band" style="margin-top: clamp(56px, 8vw, 100px); padding-block: 56px;">
-    <div class="wrap ip-engine">
-      <div>
+    <div class="wrap">
       <div class="eyebrow">one engine</div>
       <h2 class="h-sub" style="margin-top: 12px;">The same photo on the phone and on the Mac</h2>
       <p class="lead" style="margin-top: 14px; max-width: 68ch;">
@@ -129,13 +139,6 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
         The colour you choose on the train is the colour you get when you export at your desk, and a
         film you pick on the phone develops the way it does in <a href="/features/film-labor/">Film Labor</a> on the Mac.
       </p>
-      </div>
-      <div class="ip-hero-shots">
-        <img src={shot("06-grade")} width="900" height="1955" loading="lazy" decoding="async"
-             alt="The Grade tool on an iPhone, with the highlights colour wheel under a neon-lit restaurant at night" />
-        <img src={shot("07-frames")} width="900" height="1955" loading="lazy" decoding="async"
-             alt="The Frame tool on an iPhone: a temple photo on a white 4:5 border with an orange date stamp" />
-      </div>
     </div>
   </div>
 
@@ -151,13 +154,15 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
         <div class="card"><div class="eyebrow" style="color: var(--violet);">{e}</div><h3>{h}</h3><p>{p}</p></div>
       ))}
     </div>
-    <div class="ip-shots" style="margin-top: 40px;">
-      <img src={shot("02-your-own-looks")} width="900" height="1955" loading="lazy" decoding="async"
-           alt="The Looks tab on an iPhone, with Looks saved in Film Labor on the Mac applied to a dusk skyline" />
-      <img src={shot("04-your-library")} width="900" height="1955" loading="lazy" decoding="async"
-           alt="The Library on an iPhone, showing Collections and Smart Folders from the Mac above the phone's own photos" />
-      <img src={shot("03-cull")} width="900" height="1955" loading="lazy" decoding="async"
-           alt="Culling on an iPhone: a photo marked as a pick, with stars, a colour label and keywords below it" />
+    <div style="margin-top: 24px;">
+      <PhoneScreens stagger screens={[
+        { src: shot("02-your-own-looks"), label: "looks", note: "Your Mac's Looks, one tap each",
+          alt: "The Looks tab on an iPhone, with Looks saved in Film Labor on the Mac applied to a dusk skyline" },
+        { src: shot("04-your-library"), label: "library", note: "Your Mac's sets, ready offline",
+          alt: "The Library on an iPhone, showing Collections and Smart Folders from the Mac above the phone's own photos" },
+        { src: shot("03-cull"), label: "cull", note: "Swipe up to pick, down to reject",
+          alt: "Culling on an iPhone: a photo marked as a pick, with stars, a colour label and keywords below it" },
+      ]} />
     </div>
   </div>
 
@@ -216,21 +221,12 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
 </Site>
 
 <style>
-  .ip-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
-  .ip-hero-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-  .ip-hero-shots img:nth-child(2) { transform: translateY(36px); }
-  .ip-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; max-width: 980px; }
-  .ip-engine { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
-  .ip-engine .ip-hero-shots { padding-bottom: 36px; }
-  .ip-engine img, .ip-hero img, .ip-shots img { display: block; width: 100%; border-radius: 14px; }
+  .ip-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
   @media (max-width: 900px) {
-    .ip-hero, .ip-engine { grid-template-columns: minmax(0, 1fr); }
-    .ip-hero-shots { max-width: 520px; }
+    .ip-hero { grid-template-columns: minmax(0, 1fr); }
   }
-  @media (max-width: 560px) {
-    .ip-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .ip-shots img:nth-child(3):last-child { grid-column: 1 / -1; width: calc(50% - 7px); justify-self: center; }
-  }
+  .ip-ps-h { font-size: clamp(20px, 2vw, 24px); font-weight: 600; letter-spacing: -0.01em; margin-top: 12px; }
+  .ip-ps-p { color: var(--dim); line-height: 1.6; margin-top: 10px; max-width: 40ch; }
 
   .cmp-scroll { overflow-x: auto; border: 1px solid var(--border-soft); border-radius: 10px; }
   .cmp { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
