@@ -117,16 +117,11 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
         <div class="card"><div class="eyebrow">{e}</div><h3>{h}</h3><p>{p}</p></div>
       ))}
     </div>
-    <div class="ip-shots ip-shots-2" style="margin-top: 40px;">
-      <img src={shot("06-grade")} width="900" height="1955" loading="lazy" decoding="async"
-           alt="The Grade tool on an iPhone, with the highlights colour wheel under a neon-lit restaurant at night" />
-      <img src={shot("07-frames")} width="900" height="1955" loading="lazy" decoding="async"
-           alt="The Frame tool on an iPhone: a temple photo on a white 4:5 border with an orange date stamp" />
-    </div>
   </div>
 
   <div class="band" style="margin-top: clamp(56px, 8vw, 100px); padding-block: 56px;">
-    <div class="wrap">
+    <div class="wrap ip-engine">
+      <div>
       <div class="eyebrow">one engine</div>
       <h2 class="h-sub" style="margin-top: 12px;">The same photo on the phone and on the Mac</h2>
       <p class="lead" style="margin-top: 14px; max-width: 68ch;">
@@ -134,6 +129,13 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
         The colour you choose on the train is the colour you get when you export at your desk, and a
         film you pick on the phone develops the way it does in <a href="/features/film-labor/">Film Labor</a> on the Mac.
       </p>
+      </div>
+      <div class="ip-hero-shots">
+        <img src={shot("06-grade")} width="900" height="1955" loading="lazy" decoding="async"
+             alt="The Grade tool on an iPhone, with the highlights colour wheel under a neon-lit restaurant at night" />
+        <img src={shot("07-frames")} width="900" height="1955" loading="lazy" decoding="async"
+             alt="The Frame tool on an iPhone: a temple photo on a white 4:5 border with an orange date stamp" />
+      </div>
     </div>
   </div>
 
@@ -218,10 +220,11 @@ const description = "Chili RAW for iPhone edits RAW photos on the same engine as
   .ip-hero-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
   .ip-hero-shots img:nth-child(2) { transform: translateY(36px); }
   .ip-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; max-width: 980px; }
-  .ip-shots-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 650px; }
-  .ip-hero img, .ip-shots img { display: block; width: 100%; border-radius: 14px; }
+  .ip-engine { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .ip-engine .ip-hero-shots { padding-bottom: 36px; }
+  .ip-engine img, .ip-hero img, .ip-shots img { display: block; width: 100%; border-radius: 14px; }
   @media (max-width: 900px) {
-    .ip-hero { grid-template-columns: minmax(0, 1fr); }
+    .ip-hero, .ip-engine { grid-template-columns: minmax(0, 1fr); }
     .ip-hero-shots { max-width: 520px; }
   }
   @media (max-width: 560px) {
