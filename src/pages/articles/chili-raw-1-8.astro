@@ -1,0 +1,61 @@
+---
+import Article from "../../layouts/Article.astro";
+---
+<Article slug="chili-raw-1-8"
+         hero="/img/masking-tab-2.webp"
+         heroAlt="Chili RAW's Masking tab open on a red temple gate against a blue sky, with the twelve kinds of mask in the panel"
+         caption="The Masking tab. In 1.8 every mask gets more adjustments, an Amount and Refine Edges."
+         description="Chili RAW 1.8 is out: Upright for straight lines, skin smoothing that keeps texture, masks that do far more, new colour tools and importing from a card.">
+  <p>Chili RAW 1.8 is out. It is a big one, so rather than list every change, here are the parts we think you will notice first. It is a free update: Chili RAW offers it on its own, or you can choose <strong>Chili RAW ▸ Check for Updates…</strong> to get it now.</p>
+
+  <h2>Straight lines in one click</h2>
+  <p>Buildings that lean back, a horizon that slopes a little: that used to mean a few minutes with the Vertical, Horizontal and Rotate sliders. Now there is <strong>Upright</strong> at the top of Transform. <strong>Auto</strong> does as much as the photo supports, <strong>Level</strong> only turns it level, <strong>Vertical</strong> stands the verticals up, and <strong>Full</strong> does the verticals and the horizontals together.</p>
+  <p>Upright writes its answer into the same sliders you already know, so you can still nudge them afterwards. If a photo has no lines to stand up, it tells you and leaves the photo alone.</p>
+  <p>Lens Corrections gained two things as well. <strong>Remove Chromatic Aberration</strong> lines up the red and blue edges a lens leaves toward the corners, with or without a lens profile. And <strong>Fringes</strong> takes away purple and green fringes along high-contrast edges, with a Hue for each so you decide which colours count. More on the <a href="/features/lens-corrections/">lens corrections page</a>.</p>
+
+  <h2>Smooth skin, with its texture kept</h2>
+  <p>Repair has a new mode, <strong>Smooth</strong>. Paint over skin and its tone evens out, while the pores and fine texture stay where they were. That is the difference between a portrait that looks retouched and one that just looks good. Every area you paint has its own <strong>Smooth</strong> and <strong>Keep Texture</strong> sliders, so a cheek and a forehead can get different amounts. Smooth is part of Chili RAW Pro.</p>
+  <p>Heal got better too, for everyone. It holds up in deep shadows and bright highlights, and it looks for matching ground nearby instead of simply copying from beside the spot. With <strong>Paint along a line</strong> on, one drag along a wire or a stray hair removes all of it. See the <a href="/features/repair/">Repair page</a> for the four tools side by side.</p>
+
+  <h2>Masks that do far more</h2>
+  <p>A mask is only as useful as what you can do inside it, so this release adds a lot there. Masks now have <strong>Whites</strong>, <strong>Blacks</strong>, <strong>Tint</strong>, <strong>Texture</strong>, <strong>Sharpness</strong>, <strong>Noise</strong> and <strong>Moiré</strong>. Noise smooths a grainy sky or skin in one area only, and Moiré clears the false colour on fabric or a distant roof.</p>
+  <ul>
+    <li><strong>Amount</strong> fades everything a mask does at once, so you can tone an adjustment down without moving ten sliders.</li>
+    <li><strong>Refine Edges</strong> works on every kind of mask. A rough brush stroke, a gradient or a colour selection snaps to the edge of a roof or a face nearby.</li>
+    <li><strong>Pen pressure.</strong> With a graphics tablet, a lighter touch paints a thinner stroke.</li>
+    <li><strong>Your own effects.</strong> Click Save… in a mask's Quick adjust and its adjustments are kept under a name, ready for any mask in any photo.</li>
+  </ul>
+  <p>A Subject mask, or a Sky, Object or People mask with its Feather at 0, now keeps its sharp edge in large exports, so hair and branches stay crisp at full size. The <a href="/features/masking/">masking page</a> has every kind of mask, with pictures.</p>
+
+  <h2>More control over colour</h2>
+  <p>There is a new <strong>Calibration</strong> card at the end of the Edit tab, with Shadows Tint and a Hue and Saturation for each primary. It is the place to fine-tune how a camera renders colour. Color Grading has a fourth wheel, <strong>Global</strong>, that tints every tone at once. And the tone curve has <strong>Refine Saturation</strong>, which takes back the extra colour a steep curve adds.</p>
+  <p>White balance for raws has presets now: the As Shot button is a menu with Daylight, Cloudy, Shade, Tungsten, Fluorescent and Flash. The Temp slider also matches its Kelvin number on every raw now. On some raws, warm indoor shots used to change far too little when you moved it.</p>
+  <p>Colours that are too bright or too saturated to show keep their hue. A bright orange light fades toward white instead of turning flat yellow, and deep blues and greens stay the colour they were. When you export, you can choose <strong>Display P3</strong>, <strong>Adobe RGB</strong> or <strong>ProPhoto RGB</strong> instead of sRGB, for print or for screens that show more colour.</p>
+  <p>Presets have an <strong>Amount</strong> slider now, from the photo as it was up to the full preset. And you can export and import presets as files, to move them to another Mac or share them. The <a href="/features/develop/">Develop page</a> covers the whole edit.</p>
+
+  <h2>From the card to Apple Photos</h2>
+  <p><strong>File ▸ Import Photos…</strong> brings a memory card into your library. It copies or moves the photos into date folders, names them from a template, checks every copy against its original, and leaves out anything you already imported. You can give the new photos one of your presets as a starting point. The <a href="/manual/getting-started/">getting started chapter</a> walks through it.</p>
+  <p>Those name templates work in Rename and Export too, built from the date, camera, lens, ISO, rating and a sequence number, and export folders can use them, such as a folder for each year and month.</p>
+  <p>Smart folders can now look at camera, lens, ISO, focal length, aperture, flag, colour flag and file type. "Picked, 85 mm, ISO over 3200" is a folder that keeps itself up to date. Photos already in your library are read once more in the background to fill these in, so older ones can take a little while to show up. More on the <a href="/features/catalog/">catalog page</a>.</p>
+  <p>The <a href="/features/exif-iptc/">EXIF / IPTC page</a> has location, alt text and usage terms, and Copy Metadata and Paste Metadata in the Edit menu carry a photo's creator, copyright and place to others. Exports can keep only the copyright and creator, or leave out the camera and lens.</p>
+  <p>When a photo is finished, <strong>Add to Apple Photos</strong> in its right-click menu exports it at full size and puts it in Photos for you. And if you automate, there are new Shortcuts actions: Set Colour Label, Add Keywords, Find Photos and Show in Chili RAW. The Shortcuts actions are part of Chili RAW Pro.</p>
+
+  <h2>Smaller things you will feel</h2>
+  <ul>
+    <li><strong>HDR merges of handheld brackets line up</strong> even when the camera turned a little between frames, so the corners no longer show a double image.</li>
+    <li><strong>Grain shows on the photo while you edit</strong>, as strong as it will look in the full-size file at the size you are viewing.</li>
+    <li><strong>Clarity and Texture build up evenly</strong>, so low settings do something you can see.</li>
+    <li><strong>Negative Whites darkens only the brightest tones</strong>, and Dehaze stays put when you change Exposure, Contrast or Shadows.</li>
+    <li><strong>Sharpening in a fit-to-window preview</strong> looks like the exported file at that size.</li>
+  </ul>
+
+  <h2>Film Labor</h2>
+  <p>Film Labor's panel is now split into Stock, Develop, Effects and Looks, and every section folds away. Films show as small cards of your own photo, and papers as little prints in their own white, so you choose by looking.</p>
+  <p>The biggest time saver: switch the tray under the photo to <strong>Filmstrip</strong>, select photos and click <strong>Apply to</strong>, and one look goes onto all of them. The menu beside it reaches the whole folder, or only the photos that have no look yet. The arrow keys move between photos, a counter shows where you are in the folder, and there is a vectorscope under the other scopes. <a href="/features/film-labor/">Film Labor</a> is part of Chili RAW Pro.</p>
+
+  <h2>And the iPhone</h2>
+  <p>Show on iPhone now works from two Macs on the same Apple Account. The iPhone shows each Mac's sets and saved Looks side by side, and a photo sent with Send to Mac arrives on one Mac only. If you have not tried the iPhone app yet, <a href="/articles/chili-raw-for-iphone/">here is how it fits into a day</a>.</p>
+
+  <p>That is far from everything. The <a href="/changelog/2026-q4/">changelog</a> has the full list, and the <a href="/manual/">manual</a> is up to date with all of it.</p>
+  <p class="art-cta">Chili RAW updates itself, and 1.8 is free for everyone. New here? <a href="/download/">Download Chili RAW</a> and try it on your own photos.</p>
+</Article>

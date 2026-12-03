@@ -13,6 +13,14 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  { slug: "chili-raw-1-8", kicker: "Release", date: "2026-12-03",
+    title: "Chili RAW 1.8: Upright, smooth skin and masks that do more",
+    blurb: "Straight lines in one click, skin evened out with its texture kept, masks with far more in them, new colour tools, and importing from a card.",
+    image: "/img/masking-tab-2.webp", imageAlt: "Chili RAW's Masking tab open on a red temple gate against a blue sky" },
+  { slug: "chili-raw-for-iphone", kicker: "Introducing", date: "2026-12-03",
+    title: "Chili RAW for iPhone: how it fits into a day with your Mac",
+    blurb: "Choose a set on the Mac in the morning, cull and edit it on the phone with the Mac switched off, and find every change waiting at your desk.",
+    image: "/img/iphone/chili-raw-for-iphone-card.webp", imageAlt: "Three screens of Chili RAW for iPhone: the library from the Mac, a film look being chosen, and a photo being picked" },
   { slug: "how-to-edit-photos-to-look-like-film", kicker: "Film", date: "2026-11-20",
     title: "How to edit photos to look like film",
     blurb: "The order a film edit follows: a clean base, the stock, print or scan, the film's exposure, then grain and glow. Step by step on one RAW file.",

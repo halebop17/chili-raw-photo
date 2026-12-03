@@ -1,0 +1,71 @@
+---
+import Article from "../../layouts/Article.astro";
+import FilmGrid from "../../components/FilmGrid.astro";
+---
+<Article slug="chili-raw-for-iphone"
+         description="Chili RAW for iPhone, in a day: pick a set on the Mac, cull and edit it on the phone with the Mac off, add a film look, and send your iPhone shots back.">
+  <p>Chili RAW for iPhone has been on the App Store since November, and we have not said so here yet. So, a proper hello. Rather than run through it screen by screen (the <a href="/iphone/">iPhone page</a> has everything it does), here is how it actually fits into a day of taking and editing photos, from the Mac in the morning to the Mac again at night.</p>
+
+  <h2>Morning, at the Mac: choose what comes along</h2>
+  <p>It starts on the Mac. Right-click a Collection or a Smart Folder in the sidebar and choose <strong>Show on iPhone…</strong>. Chili RAW tells you how many photos that is and roughly how much of your iCloud storage they will take, then sends a copy of each one to view and edit, with its current edit already on it. The originals stay on the Mac, in their folders, untouched.</p>
+  <p>A Smart Folder works well here, say every photo with a red label. It keeps itself up to date, so a photo you mark red on the Mac turns up on the phone as well.</p>
+  <p>Everything travels through your own iCloud, on the Apple Account you already use. There is no Chili RAW account to sign up for, and no server of ours in between.</p>
+  <p>One tip before you leave the house. In the iPhone app's <strong>Sync</strong> tab, switch on <strong>Keep on this iPhone</strong> for the set you plan to work on. Its photos then all come down to the phone, about a megabyte each, ready to open without a signal. Sets you don't keep fetch each photo the first time you open it.</p>
+
+  <FilmGrid cols={2} alt="Chili RAW for iPhone"
+    tiles={[
+      { src: "/img/iphone/iphone-04-your-library.webp", label: "Library", note: "the sets your Mac shows on the iPhone" },
+      { src: "/img/iphone/iphone-03-cull.webp", label: "Culling", note: "swipe up to pick, down to reject" },
+    ]} />
+
+  <h2>On the train: cull with one thumb</h2>
+  <p>Open the set from the Library tab and go through it a photo at a time. Swipe sideways for the next one, up to pick it, down to reject it. Stars, a colour label and keywords are in the bar under the photo. Tap the photo and everything else hides, so you can look at it properly.</p>
+  <p>The set's grid filters by picks, rejects, unflagged or starred photos, which makes a second pass quick. And the Search tab looks through every set at once, by keyword, file name, camera or lens.</p>
+
+  <h2>Lunch: edit, with the Mac switched off</h2>
+  <p>This is the part people ask about most. Your Mac does not need to be on. Once a set has arrived, the phone edits its own copy of each photo, so you can work at a café, on a plane or in a hotel room while the Mac sleeps at home.</p>
+  <p>The tools sit in a row under the photo, one open at a time:</p>
+  <ul>
+    <li><strong>Light</strong> for exposure, contrast, highlights, shadows, whites and blacks, with a histogram over the photo.</li>
+    <li><strong>Colour</strong> for white balance, with As shot one tap away, plus vibrance and saturation.</li>
+    <li><strong>Structure</strong> for clarity, texture and dehaze.</li>
+    <li><strong>Grade</strong> for a colour wheel each for shadows, midtones and highlights.</li>
+    <li><strong>Crop</strong> for straightening and cropping to any ratio.</li>
+  </ul>
+  <p>Touch and hold the photo to compare with the version on your Mac. If a photo has more than one version there, say a colour edit and a black-and-white one, you can choose which one is live from the phone; the switch is made the next time Chili RAW is open on the Mac. And because the phone renders a photo the way the Mac does, the colour you settle on at lunch is the colour you will export later.</p>
+
+  <FilmGrid cols={2} alt="Chili RAW for iPhone"
+    tiles={[
+      { src: "/img/iphone/iphone-05-develop.webp", label: "Light", note: "with a histogram over the photo" },
+      { src: "/img/iphone/iphone-06-grade.webp", label: "Grade", note: "a wheel for each range of tones" },
+    ]} />
+
+  <h2>Late afternoon: a film look</h2>
+  <p>The <strong>Film</strong> tool brings <a href="/features/film-labor/">Film Labor</a> to the phone. Choose a film, then a paper to print it on or a lab scan, then the finish: grain, halation and bloom. Colour negative, slide and black-and-white films are all there, and the photo develops the way it would on the Mac.</p>
+  <p>If you have built looks of your own in Film Labor on the Mac, they come along too. They are the first thing the Film tool shows, under <strong>Looks</strong>, one tap each.</p>
+
+  <FilmGrid cols={2} alt="Chili RAW for iPhone"
+    tiles={[
+      { src: "/img/iphone/iphone-01-film-lab.webp", label: "Film", note: "a film, a paper, a finish" },
+      { src: "/img/iphone/iphone-02-your-own-looks.webp", label: "Looks", note: "the ones you saved on your Mac" },
+    ]} />
+
+  <h2>Evening: the photos you took on the phone</h2>
+  <p>Chili RAW edits the iPhone's own photos too, no Mac involved. They are under <strong>Grid</strong>, with the same tools. For sharing, <strong>Frame</strong> puts a border around the photo, square, 4:5 or story size, in white, grey or black, with an orange film camera date stamp if you like. Then share it straight from the photo.</p>
+  <p>Some phone shots deserve more than a post. Select them in the grid and choose <strong>Send to Mac</strong>. Each one goes over as the full original, with its stars and flags, into a From iPhone folder on your Mac.</p>
+
+  <FilmGrid cols={2} alt="Chili RAW for iPhone"
+    tiles={[
+      { src: "/img/iphone/iphone-07-frames.webp", label: "Frame", note: "square, 4:5 or story size" },
+    ]} />
+
+  <h2>Night, back at the desk</h2>
+  <p>Open Chili RAW on the Mac and the day comes back with you. Every pick, star, label, keyword and edit you made on the phone lands on the right photo and is saved next to it, like any edit made on the Mac. Your raw files are never changed, on either side. The photos you sent are waiting in From iPhone. And it works the other way: re-edit or re-rate a photo on the Mac, add one to the set, and the phone follows.</p>
+  <p>When you are done with a set, right-click it on the Mac and choose <strong>Stop Showing on iPhone</strong>. It leaves the phone and your iCloud, and nothing on the Mac changes. With Chili RAW 1.8 this works from two Macs on the same Apple Account as well: the phone shows both Macs' sets side by side. The <a href="/manual/collections-and-backups/">manual</a> covers the Mac side in more detail.</p>
+
+  <h2>Free, and what Pro adds</h2>
+  <p>Chili RAW for iPhone is a free download, and the free app edits the photos on your iPhone. <strong>Chili RAW Pro</strong> on the iPhone is a single in-app purchase, not a subscription. It adds the Film tool, your Mac's sets synced both ways, and Send to Mac. Chili RAW on the Mac and Chili RAW on the iPhone are separate apps, each with its own Pro.</p>
+  <p>It is an iPhone app, and it does not run on iPad.</p>
+
+  <p class="art-cta"><a href="https://apps.apple.com/app/chili-raw/id6832259875">Get Chili RAW for iPhone on the App Store</a>, and see <a href="/iphone/">everything the iPhone app does</a>. Need the Mac side? <a href="/download/">Download Chili RAW for Mac</a>.</p>
+</Article>
