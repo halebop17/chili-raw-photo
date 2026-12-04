@@ -371,3 +371,15 @@ a.card:hover .mark { color: var(--mute); }
 .tf-row label.eyebrow { height: auto; padding: 0; border: 0; border-radius: 0; color: var(--faint); font-size: 11px; cursor: default; }
 @media (max-width: 640px) { .tf-thick { flex-wrap: nowrap; } .tf-thick label.eyebrow { width: auto; } }
 @media (max-width: 420px) { .nav-download svg { display: none !important; } }
+
+/* The homepage hero: the iPhone stands beside the laptop and touches only its
+   bezel, so the Develop sliders stay in view. Where the page has no room left
+   at the side, the laptop gets smaller first; on a phone, the iPhone moves in
+   over the laptop's corner. */
+@media (max-width: 1240px) {
+  .feat .hero-duo { width: 84% !important; left: -7% !important; }
+}
+@media (max-width: 860px) {
+  .feat .hero-duo { width: 100% !important; left: 0 !important; }
+  .feat .hero-duo .hp-phone { width: 24% !important; right: -3% !important; bottom: -18px !important; }
+}
