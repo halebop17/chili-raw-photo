@@ -9,11 +9,18 @@
         "version": "next release",
         "year": null,
         "quarter": null,
-        "groups": [],
+        "groups": [
+          {
+            "name": "New",
+            "items": [
+              "<strong>RAW 9 on macOS 27.</strong> Raws from cameras Apple's newest RAW processing supports now open on it, with colour noise gone at high ISO and finer detail. The caption under the Develop tabs names the version a photo uses."
+            ]
+          }
+        ],
         "latest": false
       }
     ],
-    "count": 0
+    "count": 1
   },
   {
     "slug": "2026-q4",
