@@ -3,6 +3,22 @@
     <channel>
         <title>Chili RAW</title>
         <item>
+            <title>1.9.0</title>
+            <pubDate>Sun, 13 Dec 2026 22:16:40 +0700</pubDate>
+            <link>https://www.chiliraw.com/</link>
+            <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>RAW 9 on macOS 27.</strong> Raws from cameras Apple's newest RAW processing supports now open on it, with colour noise gone at high ISO and finer detail. The caption under the Develop tabs names the version a photo uses.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.9.0/Chili-RAW-1.9.0.dmg" length="54073926" type="application/octet-stream" sparkle:edSignature="XpcT6FdfqMd/bTBxdd/T4cbM1YO7f1tAqemAYcQ7RcZs2/UibBVFgF3Mu8wjXtMyAyk4GVwCcTwBX+SNwJz/Bg=="/>
+        </item>
+        <item>
             <title>1.8.0</title>
             <pubDate>Thu, 03 Dec 2026 17:22:27 +0700</pubDate>
             <link>https://www.chiliraw.com/</link>
@@ -99,44 +115,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.7.0/Chili-RAW-1.7.0.dmg" length="53225475" type="application/octet-stream" sparkle:edSignature="YrL8FwRBY82xNPdrnf2ayCTVAfL7SJ7B7V3cHa3icvXtRXrWUtikP67E25t4ivHRhis2wtnv52fHEseRTtcfDA=="/>
-        </item>
-        <item>
-            <title>1.6.0</title>
-            <pubDate>Sat, 14 Nov 2026 21:39:08 +0700</pubDate>
-            <link>https://www.chiliraw.com/</link>
-            <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New</h3>
-<ul>
-<li><strong>Show on iPhone.</strong> Right-click a Collection or Smart Folder and choose Show on iPhone to see and edit its photos in the Chili RAW iPhone app. Edits, stars, picks and labels made on either side reach the other, and the originals stay on your Mac.</li>
-<li><strong>Send to Mac.</strong> Photos sent from the iPhone app arrive in a folder you choose in Settings, with their stars, picks and labels.</li>
-<li><strong>A Film Labor look can be taken off a photo on a Mac without Film Labor</strong>, from the Film badge on the Develop canvas.</li>
-<li><strong>Settings has a Performance tab.</strong> Preview quality moved there from the Catalog menu, and Photos ahead sets how many of the next photos Develop keeps ready.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li><strong>In Develop, the photo now follows a slider while you drag it</strong>, instead of catching up after you let go.</li>
-<li><strong>In Film Labor, each film list now starts with the classic stocks, with Chili Originals after them.</strong></li>
-<li><strong>Raw photos on AgX start from a more natural look</strong>, with deeper shadows and fuller contrast, and lights that are blown out show as white until you pull Highlights down.</li>
-<li><strong>Highlights recovers more evenly across the slider.</strong> Around −50 it brings back a blown highlight's detail and colour, and at −100 it goes further without turning patchy.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li><strong>Moving to another photo in Develop no longer waits while the next photos are being prepared in the background.</strong></li>
-<li><strong>In Film Labor, Temp now warms the picture properly as you drag it right, and the frame no longer dims for a moment after each change.</strong></li>
-<li><strong>A black-and-white film now stays black and white when Look is below 100 %.</strong> Colour used to show through; 0 % still gives you your untouched photo back.</li>
-<li><strong>On a JPEG, HEIC, PNG, TIFF or video, the Tone Mapping choice and the AgX panels no longer show as if they did something.</strong> Only raw files are tone-mapped; anything else keeps the tone it was made with.</li>
-<li><strong>HDR HEIC exports store their brightest highlights in full instead of capping them.</strong></li>
-<li><strong>The app no longer crashes now and then as it opens.</strong></li>
-<li><strong>Blown white lights, such as LED screens and the cores of neon tubes, no longer turn pink, red or orange</strong> when Highlights is pulled down.</li>
-<li><strong>Match Colours no longer moves white balance the wrong way on some evening photos.</strong></li>
-<li><strong>In Pixels, the film frame's number no longer sits on top of a sprocket hole.</strong> It now has a gap of its own between the holes.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.6.0/Chili-RAW-1.6.0.dmg" length="52834826" type="application/octet-stream" sparkle:edSignature="Ti8/deiUmaokbHozPsMkqe4AtMf14ygVANi+0+EPRO/xZDP0NpUpGMlv4/4CyZMeOWfdhcbmhjD7fF+gtNZCBQ=="/>
         </item>
     </channel>
 </rss>

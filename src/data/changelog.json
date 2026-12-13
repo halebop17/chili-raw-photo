@@ -9,6 +9,22 @@
         "version": "next release",
         "year": null,
         "quarter": null,
+        "groups": [],
+        "latest": false
+      }
+    ],
+    "count": 0
+  },
+  {
+    "slug": "2026-q4",
+    "label": "2026 Q4",
+    "blurb": "Releases from 2026, quarter 4.",
+    "sections": [
+      {
+        "title": "December 2026",
+        "version": "1.9.0",
+        "year": 2026,
+        "quarter": 4,
         "groups": [
           {
             "name": "New",
@@ -17,16 +33,8 @@
             ]
           }
         ],
-        "latest": false
-      }
-    ],
-    "count": 1
-  },
-  {
-    "slug": "2026-q4",
-    "label": "2026 Q4",
-    "blurb": "Releases from 2026, quarter 4.",
-    "sections": [
+        "latest": true
+      },
       {
         "title": "December 2026",
         "version": "1.8.0",
@@ -88,7 +96,7 @@
             ]
           }
         ],
-        "latest": true
+        "latest": false
       },
       {
         "title": "November 2026",
@@ -359,7 +367,7 @@
         "latest": false
       }
     ],
-    "count": 173
+    "count": 174
   },
   {
     "slug": "2026-q3",
