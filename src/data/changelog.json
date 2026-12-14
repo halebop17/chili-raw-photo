@@ -9,11 +9,24 @@
         "version": "next release",
         "year": null,
         "quarter": null,
-        "groups": [],
+        "groups": [
+          {
+            "name": "Changed",
+            "items": [
+              "<strong>Repair brushes go much smaller, in finer steps.</strong> Heal, Clone, Generative Remove and Smooth reach a few pixels across for close-up work, and the Size arrows change it a little at a time."
+            ]
+          },
+          {
+            "name": "Fixed",
+            "items": [
+              "<strong>Heal and Clone work at the edge of the photo.</strong> A circle that runs past the edge used to do nothing; it now repairs the part on the picture."
+            ]
+          }
+        ],
         "latest": false
       }
     ],
-    "count": 0
+    "count": 2
   },
   {
     "slug": "2026-q4",
