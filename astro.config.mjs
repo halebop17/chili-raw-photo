@@ -8,6 +8,8 @@ import fs from "node:fs";
 // the build date: that would tell search engines every page changed on every
 // deploy, and they stop trusting the dates.
 const lastmod = JSON.parse(fs.readFileSync(new URL("./src/data/lastmod.json", import.meta.url), "utf8"));
+// The newest changelog quarter is /changelog/; its own address is kept for old links but left out of the index.
+const newestQuarter = JSON.parse(fs.readFileSync(new URL("./src/data/changelog.json", import.meta.url), "utf8")).find((p) => p.slug)?.slug;
 
 // One canonical host: www. The apex redirects to it.
 export default defineConfig({
@@ -35,6 +37,7 @@ export default defineConfig({
       credits: false,
     }),
     sitemap({
+      filter: (page) => !newestQuarter || !page.endsWith(`/changelog/${newestQuarter}/`),
       serialize(item) {
         const date = lastmod[new URL(item.url).pathname]?.date;
         if (date) item.lastmod = date;

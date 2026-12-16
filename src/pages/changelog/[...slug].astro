@@ -1,24 +1,31 @@
 ---
 import Site from "../../layouts/Site.astro";
-import pages from "../../data/changelog.json";
+import data from "../../data/changelog.json";
 
-// One route per page in the data: /changelog/ for what is in development, then
-// /changelog/2026-q3/ and so on. Generated from CHANGELOG.md, which stays the
-// only copy — see tools/changelog-to-site.py in the app repo.
+// One page per quarter: /changelog/ is the newest quarter, older ones are
+// /changelog/2026-q3/ and so on. The data's "in development" page (no slug) is
+// left out. Generated from CHANGELOG.md, which stays the only copy — see
+// tools/changelog-to-site.py in the app repo. The newest quarter's own address
+// stays for old links, out of the index (/changelog/ is that page).
+const pages = data.filter((p) => p.slug);
 export function getStaticPaths() {
-  return pages.map((p) => ({ params: { slug: p.slug || undefined }, props: { page: p } }));
+  const quarters = data.filter((p) => p.slug);
+  return [
+    { params: { slug: undefined }, props: { page: quarters[0], home: true } },
+    ...quarters.map((p, i) => ({ params: { slug: p.slug }, props: { page: p, home: false, copy: i === 0 } })),
+  ];
 }
 
-const { page } = Astro.props;
+const { page, home, copy } = Astro.props;
 const dot = { New: "oklch(0.78 0.16 145)", Changed: "oklch(0.82 0.13 85)", Fixed: "oklch(0.74 0.10 250)" };
-const href = (p) => (p.slug ? `/changelog/${p.slug}/` : "/changelog/");
+const href = (p) => (p === pages[0] ? "/changelog/" : `/changelog/${p.slug}/`);
 const count = (s) => s.groups.reduce((n, g) => n + g.items.length, 0);
-const title = page.slug ? `Changelog — ${page.label}` : "Changelog";
-const description = page.slug
-  ? `Every change to Chili RAW, the RAW photo editor for the Mac, released in ${page.label}: new features, changes and fixes, version by version.`
-  : "What is in development for the next release of Chili RAW, the RAW photo editor for the Mac: new features, changes and fixes merged so far.";
+const title = home ? "Changelog" : `Changelog — ${page.label}`;
+const description = home
+  ? `Every change to Chili RAW, the RAW photo editor for the Mac: the newest releases (${page.label}), with every earlier quarter one tab away.`
+  : `Every change to Chili RAW, the RAW photo editor for the Mac, released in ${page.label}: new features, changes and fixes, version by version.`;
 ---
-<Site title={title} name={page.slug ? page.label : "Changelog"} description={description}>
+<Site title={title} name={home ? "Changelog" : page.label} description={description} noindex={copy}>
   <div class="wrap" style="padding-top: clamp(40px, 5vw, 64px);">
     <div class="eyebrow">changelog · {page.label}</div>
     <h1 class="h-hero" style="margin-top: 16px;">Changelog</h1>
