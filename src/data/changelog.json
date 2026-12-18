@@ -22,6 +22,22 @@
     "sections": [
       {
         "title": "December 2026",
+        "version": "1.9.2",
+        "year": 2026,
+        "quarter": 4,
+        "groups": [
+          {
+            "name": "New",
+            "items": [
+              "<strong>Help ▸ Report a Problem… sends a bug report, an idea or a question straight to us, with screenshots.</strong> The same form is in the new Support tab in Settings.",
+              "<strong>Help ▸ Chili RAW Manual and What's New open the manual and the changelog on chiliraw.com.</strong>"
+            ]
+          }
+        ],
+        "latest": true
+      },
+      {
+        "title": "December 2026",
         "version": "1.9.1",
         "year": 2026,
         "quarter": 4,
@@ -39,7 +55,7 @@
             ]
           }
         ],
-        "latest": true
+        "latest": false
       },
       {
         "title": "December 2026",
@@ -388,7 +404,7 @@
         "latest": false
       }
     ],
-    "count": 176
+    "count": 178
   },
   {
     "slug": "2026-q3",
