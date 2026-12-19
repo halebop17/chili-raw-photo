@@ -208,7 +208,7 @@ Your Basic Contrast still applies in all three modes.
 **Detail.** Capture sharpening on top, noise and detail reconstruction below the divider, and — for a JPEG or other 8-bit photo — Deband at the bottom.
 
 - **Sharpening** (0…150), with **Radius** (0.5…3.0), **Detail** (0…100, default 25) and **Masking** (0…100). Sharpening starts at **40 on a RAW and 0 on a camera JPEG** — a JPEG was sharpened by the camera already. Masking holds the sharpening off flat areas like skies.
-- **NR (Apple)** (0…100) — Apple's raw noise reduction. It only exists where Apple did the demosaic, so it disables itself (and says so) on the LibRaw and Adobe DNG SDK decode paths.
+- **NR (Apple)** (0…100) — Apple's raw noise reduction. It only exists where Apple did the demosaic, so it disables itself (and says so) on the LibRaw and Adobe DNG SDK decode paths. On a photo Apple decodes with **RAW 9** (macOS 27, see below), colour noise is removed as the photo is decoded and cannot be turned off, so **0** means that cleanup alone and the slider adds luminance noise reduction on top.
 - **AI Denoise** (0…100, Pro) — works on **every** decode path, which is why it exists. It is blended against the un-denoised render, so the slider is a real strength control; around 40 % is roughly DxO's 25–30, and past ~60 it starts smoothing skin and fine texture rather than noise. Appears once the model is downloaded in **Settings ▸ AI**, and costs a second or two per render.
 - **AI Detail** (0…100, Pro) — runs the ×2 upscaling model and resamples straight back down, keeping the structure it restores and discarding the resolution it invents. **Judge it at 1:1** — at fit view you are looking at a proxy.
 

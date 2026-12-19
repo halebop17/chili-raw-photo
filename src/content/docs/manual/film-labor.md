@@ -100,9 +100,17 @@ Each tab lists the real stocks first, under **CLASSIC STOCKS**. The films after 
 
 ## Black and white
 
-Two films in the **B&W** tab: **Ancho 400**, one of ours (above), and **Tri-X 400**. Tri-X's chips — **Dev 6, Dev 7, Dev 9, Dev 11** — are development times rather than looks: each is Tri-X's own curve at that time, so a longer development gives a harder, denser negative. It opens on Dev 7.
+Three films in the **B&W** tab: **Tri-X 400** and **HP5 Plus** under Classic Stocks, and **Ancho 400**, one of ours (above). HP5 Plus is the softer and lighter of the two classics, with open shadows; Tri-X is punchier, with deeper blacks.
 
-A black-and-white negative prints on black-and-white material, so with either film chosen the Print stage offers only these two — and going back to a colour film puts a colour paper back:
+The chips under Tri-X and HP5 Plus both choose how the film was developed. They are named differently because Kodak and Ilford publish their films differently.
+
+**Tri-X 400: Dev 6, Dev 7, Dev 9, Dev 11.** Minutes in the developer, with the film shot at its normal 400. Kodak publishes Tri-X's curves at exactly those four times, so each chip is one of Kodak's own curves. Longer development gives more contrast and deeper blacks: Dev 7 is normal, Dev 6 is softer, Dev 9 and Dev 11 progressively harder. It opens on Dev 7.
+
+**HP5 Plus: Standard, Push 800, Push 1600.** The speed the film was shot at. Ilford publishes HP5 Plus as a film you can rate at 800 or 1600 and then develop for longer, and pushing it is common practice, so the chips use the words photographers use. A push means the film was underexposed and then developed longer to make up for it. The photograph keeps its brightness, but contrast rises, the shadows lose detail and the blacks go deeper. The grain is stronger too, as it is at 800 or 1600. It opens on Standard.
+
+**Roughly how they compare:** Push 800 has about the contrast of Tri-X at Dev 9, and Push 1600 goes a little past Dev 11.
+
+A black-and-white negative prints on black-and-white material, so with any of them chosen the Print stage offers only these two — and going back to a colour film puts a colour paper back:
 
 - **Polymax Fine-Art**, a fibre paper, with chips **Grade −1** to **Grade 4**: the contrast filter you printed through. Lower is softer; it opens on Grade 2.
 - **Kodak 2302**, a black-and-white print film, whose contrast is its development: **Dev 2** to **Dev 9**, opening on Dev 5.
