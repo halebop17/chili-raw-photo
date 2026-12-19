@@ -3,6 +3,22 @@
     <channel>
         <title>Chili RAW</title>
         <item>
+            <title>1.9.3</title>
+            <pubDate>Sat, 19 Dec 2026 21:35:07 +0700</pubDate>
+            <link>https://www.chiliraw.com/</link>
+            <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>HP5 Plus joins the black-and-white films in Film Labor, at box speed or pushed to 800 or 1600.</strong> Softer and lighter than Tri-X, with open shadows; the pushes trade shadow detail for deeper blacks and harder contrast.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.9.3/Chili-RAW-1.9.3.dmg" length="54310571" type="application/octet-stream" sparkle:edSignature="cZ/x9Z5jLfjaIKVTSlUPkzFZIqk4RqcqN9lZLAvMVleiahxWHfLLaSxedMftqmADWRVZs3Y/DmASzy02wdXpCQ=="/>
+        </item>
+        <item>
             <title>1.9.2</title>
             <pubDate>Sat, 19 Dec 2026 02:50:38 +0700</pubDate>
             <link>https://www.chiliraw.com/</link>
@@ -38,22 +54,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.9.1/Chili-RAW-1.9.1.dmg" length="54074906" type="application/octet-stream" sparkle:edSignature="GShdhmB1qBLG/bhLhnZrM1VlsK9CTU9SEo370g5WapNFaittdU/v/XuVKovOcn544NHSbaKVu7AE0gMSqI7FAA=="/>
-        </item>
-        <item>
-            <title>1.9.0</title>
-            <pubDate>Sun, 13 Dec 2026 22:16:40 +0700</pubDate>
-            <link>https://www.chiliraw.com/</link>
-            <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New</h3>
-<ul>
-<li><strong>RAW 9 on macOS 27.</strong> Raws from cameras Apple's newest RAW processing supports now open on it, with colour noise gone at high ISO and finer detail. The caption under the Develop tabs names the version a photo uses.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.9.0/Chili-RAW-1.9.0.dmg" length="54073926" type="application/octet-stream" sparkle:edSignature="XpcT6FdfqMd/bTBxdd/T4cbM1YO7f1tAqemAYcQ7RcZs2/UibBVFgF3Mu8wjXtMyAyk4GVwCcTwBX+SNwJz/Bg=="/>
         </item>
     </channel>
 </rss>

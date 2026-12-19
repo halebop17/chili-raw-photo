@@ -22,6 +22,21 @@
     "sections": [
       {
         "title": "December 2026",
+        "version": "1.9.3",
+        "year": 2026,
+        "quarter": 4,
+        "groups": [
+          {
+            "name": "New",
+            "items": [
+              "<strong>HP5 Plus joins the black-and-white films in Film Labor, at box speed or pushed to 800 or 1600.</strong> Softer and lighter than Tri-X, with open shadows; the pushes trade shadow detail for deeper blacks and harder contrast."
+            ]
+          }
+        ],
+        "latest": true
+      },
+      {
+        "title": "December 2026",
         "version": "1.9.2",
         "year": 2026,
         "quarter": 4,
@@ -34,7 +49,7 @@
             ]
           }
         ],
-        "latest": true
+        "latest": false
       },
       {
         "title": "December 2026",
@@ -404,7 +419,7 @@
         "latest": false
       }
     ],
-    "count": 178
+    "count": 179
   },
   {
     "slug": "2026-q3",
