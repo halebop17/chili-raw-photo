@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User manual
+    url: https://monokern.app/chili-raw/manual
+    about: Every feature in the app, chapter by chapter — worth a look first.
+  - name: Keyboard shortcuts
+    url: https://monokern.app/chili-raw/manual/keyboard-shortcuts
+    about: Every key in the app, on one page.

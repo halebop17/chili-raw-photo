@@ -1,0 +1,58 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Chili RAW</title>
+        <item>
+            <title>2.0.0</title>
+            <pubDate>Thu, 24 Dec 2026 14:26:31 +0700</pubDate>
+            <link>https://monokern.app/chili-raw</link>
+            <sparkle:fullReleaseNotesLink>https://monokern.app/chili-raw/changelog</sparkle:fullReleaseNotesLink>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>FP4 Plus, Pan F Plus and Delta 3200 join the black-and-white films in Film Labor.</strong> FP4 Plus is the fine-grained 125-speed film, crisper than HP5; Pan F Plus, at 50, has the finest grain of the black-and-white films and prints reds dark and blue skies light; Delta 3200 is the fast, grainy one, rated at EI 800, 1600, 3200 or 6400.</li>
+<li><strong>Lens Corrections can use Adobe's lens profiles when Lightroom, Camera Raw or the free DNG Converter is on your Mac.</strong> Pick Adobe profile as the Source, or stay on Automatic, which now tries Adobe's profile before Lensfun.</li>
+<li><strong>Tethered shooting with Canon, Nikon, Fujifilm and Sony cameras: each photo lands in your folder and in the grid as you take it, and stays on the camera's card.</strong> File ▸ Tethered Shooting… also has live view, shutter speed, aperture and ISO, shows each new photo full screen, and can put a preset on it.</li>
+<li><strong>Make folders without leaving Chili RAW.</strong> Right-click a folder in the sidebar and choose New Folder…, or use New Folder in the window that + opens.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v2.0.0/Chili-RAW-2.0.0.dmg" length="54844817" type="application/octet-stream" sparkle:edSignature="l0V3HbNnJCnXNVl3ckf2UVYVxqDP44SnTQoeHnD4mtJCRLvvQdNWVFojgU4/X6DajK4CpSuojD0ddOVxHNBIBw=="/>
+        </item>
+        <item>
+            <title>1.9.3</title>
+            <pubDate>Sat, 19 Dec 2026 21:35:07 +0700</pubDate>
+            <link>https://www.chiliraw.com/</link>
+            <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>HP5 Plus joins the black-and-white films in Film Labor, at box speed or pushed to 800 or 1600.</strong> Softer and lighter than Tri-X, with open shadows; the pushes trade shadow detail for deeper blacks and harder contrast.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.9.3/Chili-RAW-1.9.3.dmg" length="54310571" type="application/octet-stream" sparkle:edSignature="cZ/x9Z5jLfjaIKVTSlUPkzFZIqk4RqcqN9lZLAvMVleiahxWHfLLaSxedMftqmADWRVZs3Y/DmASzy02wdXpCQ=="/>
+        </item>
+        <item>
+            <title>1.9.2</title>
+            <pubDate>Sat, 19 Dec 2026 02:50:38 +0700</pubDate>
+            <link>https://www.chiliraw.com/</link>
+            <sparkle:fullReleaseNotesLink>https://www.chiliraw.com/changelog/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>Help ▸ Report a Problem… sends a bug report, an idea or a question straight to us, with screenshots.</strong> The same form is in the new Support tab in Settings.</li>
+<li><strong>Help ▸ Chili RAW Manual and What's New open the manual and the changelog on chiliraw.com.</strong></li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halebop17/chili-raw-photo/releases/download/v1.9.2/Chili-RAW-1.9.2.dmg" length="54291058" type="application/octet-stream" sparkle:edSignature="k2mxTYEQHuIObSRW/oR0LGWAppMR3IiRd73B37oMaeF9shDg0umzrjFOhvSKH47d5y+ZtAGrXyNtGaa4rQKEAg=="/>
+        </item>
+    </channel>
+</rss>
